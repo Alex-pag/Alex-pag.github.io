@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Money Level</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="sky" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon" data-icon="gamepad"></span>
+      <span class="brand-name">MONEY LEVEL</span>
+    </div>
+    <div class="topbar-right">
+      <div class="level-pill" id="topLevel"></div>
+      <button class="icon-btn" id="btnSettings" aria-label="Ajustes" data-icon="gear"></button>
+    </div>
+  </header>
+
+  <main id="pages">
+    <section class="page active" id="page-home"></section>
+    <section class="page" id="page-moves"></section>
+    <section class="page" id="page-stats"></section>
+    <section class="page" id="page-goals"></section>
+    <section class="page" id="page-settings"></section>
+  </main>
+
+  <nav class="tabbar">
+    <button class="tab active" data-go="home"><span data-icon="dash"></span><b>Inicio</b></button>
+    <button class="tab" data-go="moves"><span data-icon="list"></span><b>Movimientos</b></button>
+    <button class="fab" id="fab" aria-label="Nuevo movimiento"><span data-icon="plus"></span></button>
+    <button class="tab" data-go="stats"><span data-icon="bars"></span><b>Estadísticas</b></button>
+    <button class="tab" data-go="goals"><span data-icon="heart"></span><b>Metas</b></button>
+  </nav>
+
+  <div id="sheetLayer" class="sheet-layer">
+    <div class="sheet-backdrop"></div>
+    <div class="sheet" role="dialog" aria-modal="true">
+      <div class="sheet-grip"></div>
+      <div class="sheet-body"></div>
+    </div>
+  </div>
+
+  <div id="levelUp" class="levelup">
+    <canvas id="confetti"></canvas>
+    <div class="lu-rays"></div>
+    <div class="lu-card">
+      <div class="lu-shield"></div>
+      <div class="lu-kicker">¡META COMPLETADA!</div>
+      <div class="lu-title">¡LEVEL UP!</div>
+      <div class="lu-level"></div>
+      <div class="lu-text"></div>
+      <button class="btn primary lu-btn">¡Vamos por más!</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

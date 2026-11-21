@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff2c7">
+  <meta name="description" content="La Chila. Te pica rico.">
+  <title>La Chila — Te pica rico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=DM+Sans:wght@400;500;600;700;800&family=Lobster&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="poster" id="poster">
+    <div class="grain" aria-hidden="true"></div>
+    <header class="masthead" aria-label="La Chila">
+      <span class="pepper-mark" aria-hidden="true">
+        <svg viewBox="0 0 58 68"><path class="pepper-leaf" d="M31 14C35 4 46 4 51 8c-2 8-9 13-20 12"/><path class="pepper-stem" d="M31 17c-1-7 1-11 5-14"/><path class="pepper-shape" d="M30 16C19 11 9 17 9 29c0 12 13 25 21 31 4-11 18-26 16-38-2-10-9-13-16-6Z"/></svg>
+      </span>
+      <span class="brand-name">La Chila<sup>®</sup></span>
+      <span class="masthead-rule"></span>
+      <span class="masthead-note">Sabor que se siente</span>
+    </header>
+
+    <section class="stage" aria-labelledby="slogan">
+      <div class="slogan-wrap">
+        <p class="overline"><span></span> UNA SENSACI&Oacute;N MUY CHILA <span></span></p>
+        <h1 id="slogan"><span class="word te">TE</span><span class="word pica">PICA</span><span class="word rico">RICO</span></h1>
+        <div class="underline-scribble" aria-hidden="true"></div>
+        <p class="whisper" id="reaction" aria-live="polite">Ay, ay, ay... &iexcl;qu&eacute; rico!</p>
+      </div>
+
+      <div class="pepper-scene" id="pepper-scene" aria-hidden="true">
+        <svg class="big-chile" viewBox="0 0 500 320">
+          <defs>
+            <linearGradient id="chile" x1=".1" y1=".15" x2=".85" y2=".9"><stop stop-color="#f32331"/><stop offset=".54" stop-color="#d90920"/><stop offset="1" stop-color="#9f0b20"/></linearGradient>
+            <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9993"/><stop offset="1" stop-color="#ff7777"/></linearGradient>
+            <filter id="shadow" x="-.15" y="-.2" width="1.3" height="1.5"><feDropShadow dx="1" dy="7" stdDeviation="4" flood-color="#57101b" flood-opacity=".2"/></filter>
+          </defs>
+          <g class="flames">
+            <path class="flame-yellow" d="M53 228 C32 209 21 186 34 158 C43 168 51 183 57 198 C49 152 66 110 96 78 C91 116 103 134 119 149 C113 101 137 56 166 27 C159 79 182 110 197 139 C201 97 231 65 261 47 C250 97 265 127 282 148 C294 115 321 88 349 75 C337 118 347 149 367 165 C389 151 405 130 414 105 C432 158 411 201 378 226 C282 241 145 241 53 228Z"/>
+            <path class="flame-orange" d="M79 220 C65 195 69 169 84 144 C88 170 97 185 109 197 C101 156 123 123 144 101 C137 145 152 167 166 185 C162 143 184 107 208 82 C200 130 217 160 231 180 C233 146 254 120 276 104 C267 143 281 171 297 188 C307 165 324 149 342 140 C331 176 341 199 361 218Z"/>
+            <path class="flame-red" d="M119 217 C108 192 114 173 127 155 C128 178 140 194 154 205 C148 175 165 150 180 132 C176 163 190 187 204 203 C202 176 216 153 233 139 C229 170 241 191 256 205 C264 188 275 176 289 168 C281 191 291 207 306 218Z"/>
+          </g>
+          <g class="chile-art" filter="url(#shadow)">
+            <path class="pepper-body" d="M47 230 C88 192 145 151 208 118 C264 88 308 69 340 74 C366 78 382 95 380 115 C378 138 351 156 322 173 C254 213 177 251 113 262 C74 269 44 260 39 245 C37 240 40 235 47 230Z"/>
+            <path class="pepper-gloss" d="M66 237 C111 197 163 161 218 131 C264 105 309 84 336 84 C350 84 358 89 362 97 C340 89 307 105 274 121 C216 149 157 186 111 220 C91 234 75 243 60 246Z"/>
+            <path class="chile-stem" d="M332 98 C341 84 350 68 356 51 C362 34 372 22 387 18 C394 16 400 20 400 26 C400 31 395 34 390 32 C383 28 376 31 372 38 C366 47 364 61 360 74 C357 85 352 94 347 100 C342 104 336 102 332 98Z"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="hero-actions">
+        <button class="feel-button" id="feel-button" type="button" aria-label="Toca el chile para activar el efecto">
+          <span class="button-icon" aria-hidden="true">&bull;</span><span class="button-copy">TOCA EL CHILE</span>
+        </button>
+        <a class="hero-cta" href="#salsas">Ver salsas <span aria-hidden="true">&darr;</span></a>
+      </div>
+      <div class="side-note">PICA<br>Y SONR&Iacute;E <span>↗</span></div>
+    </section>
+
+    <footer class="poster-footer"><span>HECHO CON SABOR</span><span class="footer-pepper">✳</span><span>LA CHILA &bull; TE PICA RICO</span></footer>
+    <div class="heat-flash" id="heat-flash" aria-hidden="true"></div>
+  </main>
+<section class="salsa-section" id="salsas" aria-labelledby="salsa-heading">
+  <div class="salsa-inner">
+    <p class="salsa-kicker"><span></span> SABORES DE LA CHILA <span></span></p>
+    <div class="salsa-heading-row">
+      <div>
+        <h2 id="salsa-heading">Nuestras salsas</h2>
+        <p class="salsa-intro">Elige tu favorita y escr&iacute;benos para acordar tu pedido.</p>
+      </div>
+      <span class="salsa-currency">PRECIOS EN MXN</span>
+    </div>
+    <div class="salsa-grid" role="group" aria-label="Elige una o varias salsas">
+      <button class="salsa-card salsa-card-verde" type="button" data-name="Salsa Verde" data-price="60.00" aria-pressed="false">
+        <span class="salsa-photo"><img src="img/salsa-verde.jpg" alt="Frasco de Salsa Verde La Chila de 260 ml" width="449" height="768" loading="lazy" decoding="async"><span class="salsa-check" aria-hidden="true">✓</span></span>
+        <span class="salsa-body"><span class="salsa-number">01 · 260 ml</span><span class="salsa-card-name">Salsa Verde</span><span class="salsa-price">$60 <span>MXN</span></span><span class="salsa-card-hint">Toca para elegir</span></span>
+      </button>
+      <button class="salsa-card salsa-card-roja" type="button" data-name="Salsa Roja" data-price="70.00" aria-pressed="false">
+        <span class="salsa-photo"><img src="img/salsa-roja.jpg" alt="Frasco de Salsa Roja La Chila de 260 ml" width="499" height="688" loading="lazy" decoding="async"><span class="salsa-check" aria-hidden="true">✓</span></span>
+        <span class="salsa-body"><span class="salsa-number">02 · 260 ml</span><span class="salsa-card-name">Salsa Roja</span><span class="salsa-price">$70 <span>MXN</span></span><span class="salsa-card-hint">Toca para elegir</span></span>
+      </button>
+      <button class="salsa-card salsa-card-macha" type="button" data-name="Salsa Macha" data-price="90.00" aria-pressed="false">
+        <span class="salsa-photo"><img src="img/salsa-macha.jpg" alt="Frasco de Salsa Macha La Chila de 260 ml" width="447" height="768" loading="lazy" decoding="async"><span class="salsa-check" aria-hidden="true">✓</span></span>
+        <span class="salsa-body"><span class="salsa-number">03 · 260 ml</span><span class="salsa-card-name">Salsa Macha</span><span class="salsa-price">$90 <span>MXN</span></span><span class="salsa-card-hint">Toca para elegir</span></span>
+      </button>
+    </div>
+    <p class="salsa-swipe" aria-hidden="true">Desliza para ver más <span>→</span></p>
+    <div class="salsa-order-panel" id="salsa-order-panel" hidden aria-live="polite">
+      <p class="salsa-order-summary" id="salsa-order-summary"></p>
+      <a class="salsa-order-button" id="salsa-order-link" href="https://wa.me/529982188205" target="_blank" rel="noopener noreferrer">
+        Hacer pedido por WhatsApp <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+  <footer class="poster-footer salsa-footer" aria-label="La Chila">
+    <span>HECHO CON SABOR</span>
+    <span class="footer-pepper" aria-hidden="true">&#10035;</span>
+    <span>LA CHILA &bull; TE PICA RICO</span>
+  </footer>
+</section>
+<a class="whatsapp-float" href="https://wa.me/529982188205?text=Hola%2C%20me%20interesan%20las%20salsas%20de%20La%20Chila.%20%C2%BFPodemos%20acordar%20mi%20pedido%3F" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp al 998 218 8205 para pedir salsas">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.1A12.7 12.7 0 0 0 5.2 22.5L3.5 29l6.7-1.7A12.8 12.8 0 1 0 16 3.1Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M12.1 9.6c-.4-.9-.8-.9-1.2-.9h-1c-.4 0-.9.2-1.3.7s-1.7 1.7-1.7 4.1 1.8 4.8 2.1 5.1c.2.3 3.5 5.5 8.6 7.4 4.3 1.6 5.2 1.3 6.1 1.2.9-.1 2.9-1.2 3.3-2.3.4-1.1.4-2 .3-2.3-.1-.2-.4-.4-.9-.7s-2.9-1.4-3.4-1.6c-.5-.2-.8-.2-1.1.3-.3.5-1.3 1.6-1.6 1.9-.3.3-.6.4-1.1.1-.5-.2-2.1-.8-4-2.4-1.5-1.3-2.5-2.9-2.8-3.4-.3-.5 0-.8.2-1 .2-.2.5-.6.8-.9.3-.3.4-.5.5-.8.2-.3.1-.6 0-.9s-1.1-2.8-1.5-3.8Z" fill="currentColor" transform="translate(4 0) scale(.78)"/></svg>
+  <span class="whatsapp-label">Pide por WhatsApp</span>
+</a>
+  <script src="script.js" defer></script>
+</body>
+</html>
