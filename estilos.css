@@ -163,6 +163,7 @@ em{font-style:italic;color:var(--coral)}
 .foot{border-top:1px solid #e8e0d1;padding:28px 0 96px}
 .foot-in{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
 .foot-note{color:var(--muted);font-size:14px}
+.foot-legal a{color:inherit;text-underline-offset:3px}
 
 /* WhatsApp flotante */
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -8px rgba(0,0,0,.45)}
