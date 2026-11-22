@@ -1,1 +1,283 @@
-<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Mesa de Marea: proyecto de muestra de página web para un restaurante costero en Cancún."><meta name="theme-color" content="#fffaf1"><title>Mesa de Marea — Cocina costera</title><link rel="stylesheet" href="./styles.css"><style>.demo-ribbon a{color:inherit}.reservation .orange-button{grid-column:2;justify-self:start}.menu-list p b{color:#172a77;font-size:13px}@media(max-width:760px){.reservation .orange-button{grid-column:1}}</style></head><body class="restaurante" data-layout="restaurante"><div class="demo-ribbon"><a href="../../index.html#contacto">PROYECTO DE MUESTRA · ¿QUIERES UNA PÁGINA ASÍ? →</a></div><header class="food-head"><a class="food-brand" href="#inicio">Mesa de Marea<small>COCINA COSTERA · CANCÚN</small></a><nav aria-label="Navegación principal"><a href="#menu">Menú</a><a href="#concepto">Nosotros</a><a href="#reservas">Reservas</a></nav></header><main id="inicio"><section class="food-hero"><div><p class="overline">Restaurante costero · Cancún</p><h1>Una mesa<br>para <em>descubrir.</em></h1><p>Pescados y mariscos frescos, preparados al momento.</p><a class="orange-button" href="#menu">Ver el menú</a></div><img src="./assets/hero.jpg" alt="Tostada de mariscos servida en plato de cerámica" width="1400" height="933"></section><section id="menu" class="menu"><div class="menu-heading"><span>01 / MENÚ</span><h2>Menú costero de temporada</h2></div><div class="menu-list"><article><b>01</b><h3>Tostada del día</h3><p>Pescado fresco, aguacate, cebolla morada y salsa de la casa. <b>$145</b></p></article><article><b>02</b><h3>Aguachile verde</h3><p>Camarón, pepino, chile serrano y limón recién exprimido. <b>$210</b></p></article><article><b>03</b><h3>Pescado a la talla</h3><p>Para compartir entre 2 o 3 personas, con arroz y tortillas. <b>$480</b></p></article><article><b>04</b><h3>Pay de limón</h3><p>Receta de la casa para cerrar con algo dulce. <b>$85</b></p></article></div><small>Precios en pesos mexicanos.</small></section><section id="concepto" class="food-story"><img src="./assets/hero.jpg" alt="Platillo de mariscos en una mesa del restaurante" width="1400" height="933" loading="lazy"><div><p class="overline">NOSOTROS</p><h2>Cocina con<br><em>identidad propia.</em></h2><p>Compramos el pescado cada mañana y cocinamos sin prisas. Un lugar para comer rico con la familia o los amigos, a unos minutos del mar.</p></div></section><section id="reservas" class="reservation"><div><p class="overline">RESERVAS Y CONTACTO</p><h2>Te guardamos<br>una mesa.</h2></div><p>Martes a domingo · 1:00 pm a 10:00 pm<br>Cancún, Quintana Roo</p><a class="orange-button" href="https://wa.me/529985358145?text=Hola%20Alexis%2C%20vi%20la%20p%C3%A1gina%20de%20muestra%20Mesa%20de%20Marea%20y%20quiero%20una%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Reservar por WhatsApp</a></section></main><footer>Mesa de Marea<span>PROYECTO DE MUESTRA · DISEÑO: ALEXIS CAAMAL</span></footer><script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const target=document.querySelector(a.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});history.replaceState(null,'',a.getAttribute('href'));}}));</script></body></html>
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mesa de Marea — Mariscos frescos en Cancún</title>
+  <meta name="description" content="Mesa de Marea: aguachiles, tostadas y pescado a la talla en Cancún. Mira el menú con precios, horarios y ubicación, y reserva por WhatsApp. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta name="theme-color" content="#1b3a8c">
+  <link rel="canonical" href="https://alex-pag.github.io/proyectos/mesa-de-marea/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://alex-pag.github.io/proyectos/mesa-de-marea/">
+  <meta property="og:title" content="Mesa de Marea — Mariscos frescos en Cancún">
+  <meta property="og:description" content="Menú con precios, horarios, ubicación y reservas por WhatsApp. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta property="og:image" content="https://alex-pag.github.io/proyectos/mesa-de-marea/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b3a8c'/%3E%3Cpath d='M10 38c6-6 11-6 17 0s11 6 17 0 9-5 10-4' fill='none' stroke='%23fffbf4' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='20' r='6' fill='%23e4572e'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="assets/img/talavera-640.webp" imagesrcset="assets/img/talavera-640.webp 640w, assets/img/talavera-1100.webp 1100w" imagesizes="(min-width: 960px) 46vw, 92vw">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#menu" data-i18n="skip">Saltar al menú</a>
+
+  <header class="header" id="top">
+    <div class="wrap header-in">
+      <a class="brand" href="#inicio" aria-label="Mesa de Marea, inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11"/><path d="M6 24c4-4 7-4 11 0s7 4 11 0 6-3 7-2.5" fill="none" stroke="#fffbf4" stroke-width="3.2" stroke-linecap="round"/><circle cx="28" cy="12.5" r="4" fill="#e4572e"/></svg>
+        <span>Mesa de Marea<small data-i18n="brandSub">Cocina costera · Cancún</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#menu" data-i18n="navMenu">Menú</a>
+        <a href="#galeria" data-i18n="navGallery">Galería</a>
+        <a href="#resenas" data-i18n="navReviews">Reseñas</a>
+        <a href="#visitanos" data-i18n="navVisit">Horarios y ubicación</a>
+      </nav>
+      <div class="header-tools">
+        <button class="lang" type="button" id="lang" aria-label="Switch to English"><span class="lang-on">ES</span><span class="lang-off">EN</span></button>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="openMenu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="status" id="status" hidden><span class="status-dot"></span><span id="status-text"></span></p>
+          <h1><span data-i18n="heroT1">Mariscos frescos,</span> <em data-i18n="heroT2">sabor de costa.</em></h1>
+          <p class="hero-sub" data-i18n="heroSub">Aguachiles, tostadas y pescado a la talla preparados al momento con lo que llega cada mañana del mar.</p>
+          <div class="hero-cta">
+            <a class="btn btn-coral" href="#menu"><span data-i18n="ctaMenu">Ver el menú</span> <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12m0 0-5-5m5 5 5-5"/></svg></a>
+            <a class="btn btn-line js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener"><span data-i18n="ctaBook">Reservar por WhatsApp</span></a>
+          </div>
+          <ul class="hero-facts">
+            <li><b data-i18n="fact1a">Pesca del día</b><span data-i18n="fact1b">compramos cada mañana</span></li>
+            <li><b data-i18n="fact2a">Terraza</b><span data-i18n="fact2b">con brisa y sombra</span></li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <div class="arch">
+            <img src="assets/img/talavera-640.webp" srcset="assets/img/talavera-640.webp 640w, assets/img/talavera-1100.webp 1100w" sizes="(min-width: 960px) 46vw, 92vw" width="1100" height="1375" alt="Ceviche de pescado con aguacate servido en un plato azul de talavera, junto a una canasta de totopos" data-i18n-alt="heroAlt" fetchpriority="high">
+          </div>
+          <figcaption class="hero-tag"><span data-i18n="heroTag">Ceviche de la casa</span> <b>$165</b></figcaption>
+        </figure>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c120-26 240-26 360 0s240 26 360 0 240-26 360 0 240 26 360 0v30H0z"/></svg>
+    </section>
+
+    <!-- MENÚ -->
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="menuEyebrow">La carta</p>
+          <h2 id="menu-title" data-i18n="menuTitle">Del mar a tu mesa</h2>
+          <p class="sec-sub" data-i18n="menuSub">Precios en pesos mexicanos, IVA incluido. Pregunta por la pesca del día.</p>
+        </header>
+
+        <nav class="chips" aria-label="Categorías del menú" data-i18n-aria="menuCats">
+          <a href="#cat-crudos" data-i18n="catRaw">Crudos</a>
+          <a href="#cat-tostadas" data-i18n="catTostadas">Tostadas y tacos</a>
+          <a href="#cat-calientes" data-i18n="catHot">Calientes</a>
+          <a href="#cat-bebidas" data-i18n="catDrinks">Bebidas</a>
+          <a href="#cat-postres" data-i18n="catDessert">Postres</a>
+        </nav>
+
+        <div class="carta">
+          <div class="carta-group reveal" id="cat-crudos">
+            <h3 data-i18n="catRaw">Crudos</h3>
+            <ul>
+              <li><div class="dish"><span class="dish-name" data-i18n="d1">Aguachile verde</span><span class="dots"></span><b>$210</b></div><p data-i18n="d1d">Camarón, pepino, cebolla morada y chile serrano en limón recién exprimido.</p><span class="pill pill-hot" data-i18n="hot">Picante</span></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d2">Ceviche de la casa</span><span class="dots"></span><b>$165</b></div><p data-i18n="d2d">Pescado blanco, jitomate, cilantro y aguacate. Con totopos recién hechos.</p><span class="pill" data-i18n="fav">Favorito</span></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d3">Coctel de camarón</span><span class="dots"></span><b>$185</b></div><p data-i18n="d3d">Camarón cocido, salsa de la casa, aguacate y galletas saladas.</p></li>
+            </ul>
+          </div>
+          <div class="carta-group reveal" id="cat-tostadas">
+            <h3 data-i18n="catTostadas">Tostadas y tacos</h3>
+            <ul>
+              <li><div class="dish"><span class="dish-name" data-i18n="d4">Tostada de atún</span><span class="dots"></span><b>$145</b></div><p data-i18n="d4d">Atún fresco, mango, pepino y aderezo de chipotle.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d5">Tacos de pescado (3)</span><span class="dots"></span><b>$150</b></div><p data-i18n="d5d">Pescado capeado, col morada, crema de chipotle y limón.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d6">Taco gobernador (2)</span><span class="dots"></span><b>$140</b></div><p data-i18n="d6d">Camarón con queso gratinado en tortilla de maíz dorada.</p></li>
+            </ul>
+          </div>
+          <div class="carta-group reveal" id="cat-calientes">
+            <h3 data-i18n="catHot">Calientes y para compartir</h3>
+            <ul>
+              <li><div class="dish"><span class="dish-name" data-i18n="d7">Pescado a la talla</span><span class="dots"></span><b>$480</b></div><p data-i18n="d7d">Para 2 o 3 personas. Con arroz, frijoles y tortillas hechas a mano.</p><span class="pill" data-i18n="share">Para compartir</span></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d8">Camarones al mojo de ajo</span><span class="dots"></span><b>$265</b></div><p data-i18n="d8d">Camarón grande salteado en ajo y mantequilla, con arroz blanco.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d9">Pulpo a las brasas</span><span class="dots"></span><b>$320</b></div><p data-i18n="d9d">Pulpo tierno con papas cambray y salsa de chile guajillo.</p></li>
+            </ul>
+          </div>
+          <div class="carta-group reveal" id="cat-bebidas">
+            <h3 data-i18n="catDrinks">Bebidas</h3>
+            <ul>
+              <li><div class="dish"><span class="dish-name" data-i18n="d10">Michelada de la casa</span><span class="dots"></span><b>$85</b></div><p data-i18n="d10d">Cerveza, limón, salsas y escarchado de chile.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d11">Agua fresca del día</span><span class="dots"></span><b>$45</b></div><p data-i18n="d11d">Jamaica, horchata o limón con chía. Jarra: $120.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d12">Refresco de vidrio</span><span class="dots"></span><b>$40</b></div><p data-i18n="d12d">Bien frío, como debe ser.</p></li>
+            </ul>
+          </div>
+          <div class="carta-group reveal" id="cat-postres">
+            <h3 data-i18n="catDessert">Postres</h3>
+            <ul>
+              <li><div class="dish"><span class="dish-name" data-i18n="d13">Pay de limón</span><span class="dots"></span><b>$85</b></div><p data-i18n="d13d">Receta de la casa, con base de galleta y merengue tostado.</p></li>
+              <li><div class="dish"><span class="dish-name" data-i18n="d14">Plátanos fritos</span><span class="dots"></span><b>$75</b></div><p data-i18n="d14d">Con lechera, canela y una bola de helado de vainilla.</p></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery section" id="galeria" aria-labelledby="gal-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="galEyebrow">Galería</p>
+          <h2 id="gal-title" data-i18n="galTitle">Se come con los ojos</h2>
+        </header>
+        <ul class="grid-gal">
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/tostada-800.webp"><img src="assets/img/tostada-420.webp" width="420" height="420" loading="lazy" decoding="async" alt="Tostada de atún con mango, pepino y limón" data-i18n-alt="g1"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/camaron-800.webp"><img src="assets/img/camaron-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Platón de camarones cocidos con limones y salsa coctelera" data-i18n-alt="g2"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/aguachile-800.webp"><img src="assets/img/aguachile-420.webp" width="420" height="420" loading="lazy" decoding="async" alt="Aguachile con rodajas de pepino, cebolla morada y cilantro" data-i18n-alt="g3"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/michelada-800.webp"><img src="assets/img/michelada-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Cerveza servida en un vaso escarchado con chile para preparar una michelada" data-i18n-alt="g4"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/mesa-800.webp"><img src="assets/img/mesa-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Mesa de madera con tostadas, ceviche de atún y una bebida de jamaica" data-i18n-alt="g5"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/pescado-800.webp"><img src="assets/img/pescado-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Pescado frito servido sobre salsa naranja y aguacate" data-i18n-alt="g6"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/pulpo-800.webp"><img src="assets/img/pulpo-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Mariscada con camarones, pulpo y tortillas" data-i18n-alt="g7"></button></li>
+          <li class="reveal tall"><button type="button" class="shot" data-full="assets/img/ceviche-800.webp"><img src="assets/img/ceviche-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Ceviche con camote, elote y calamar frito" data-i18n-alt="g8"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="about section" aria-labelledby="about-title">
+      <div class="wrap about-in">
+        <figure class="about-media reveal">
+          <img src="assets/img/playa-600.webp" srcset="assets/img/playa-600.webp 600w, assets/img/playa-1000.webp 1000w" sizes="(min-width: 960px) 40vw, 92vw" width="1000" height="1250" loading="lazy" decoding="async" alt="Palapa y camastros frente al mar turquesa del Caribe, con una bebida fría en primer plano" data-i18n-alt="aboutAlt">
+        </figure>
+        <div class="about-copy reveal">
+          <p class="eyebrow" data-i18n="aboutEyebrow">Nosotros</p>
+          <h2 id="about-title"><span data-i18n="aboutT1">Cocina de playa,</span> <em data-i18n="aboutT2">sin prisas.</em></h2>
+          <p data-i18n="aboutP1">Mesa de Marea nació de las comidas de domingo frente al mar: un platón al centro, tortillas calientes y la plática que se alarga hasta el atardecer.</p>
+          <p data-i18n="aboutP2">Compramos el pescado cada mañana a pescadores de la zona y preparamos todo al momento. Si no está fresco, no sale de la cocina.</p>
+          <dl class="stats">
+            <div><dt data-i18n="st1">platillos en la carta</dt><dd>15</dd></div>
+            <div><dt data-i18n="st2">pescado del día</dt><dd>100%</dd></div>
+            <div><dt data-i18n="st3">mesas en terraza</dt><dd>12</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section class="reviews section" id="resenas" aria-labelledby="rev-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="revEyebrow">Reseñas</p>
+          <h2 id="rev-title" data-i18n="revTitle">Lo que dicen en la mesa</h2>
+          <p class="sec-sub note" data-i18n="revNote">Reseñas de ejemplo para esta página de muestra.</p>
+        </header>
+        <ul class="rev-list">
+          <li class="rev reveal">
+            <div class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</div>
+            <blockquote data-i18n="r1">“El aguachile verde está buenísimo y el servicio fue rapidísimo. Volvimos al día siguiente.”</blockquote>
+            <p class="rev-who"><b>Mariana G.</b> <span data-i18n="r1w">Cancún</span></p>
+          </li>
+          <li class="rev reveal">
+            <div class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</div>
+            <blockquote data-i18n="r2">“Best fish tacos we had in Cancún. Friendly staff and the menu is in English too.”</blockquote>
+            <p class="rev-who"><b>Daniel R.</b> <span data-i18n="r2w">Toronto, Canadá</span></p>
+          </li>
+          <li class="rev reveal">
+            <div class="stars" role="img" aria-label="4 de 5 estrellas" data-i18n-aria="stars4">★★★★<span>★</span></div>
+            <blockquote data-i18n="r3">“El pescado a la talla alcanza para tres. Reservamos por WhatsApp y nos guardaron mesa en la terraza.”</blockquote>
+            <p class="rev-who"><b>Luis P.</b> <span data-i18n="r3w">Playa del Carmen</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HORARIOS Y UBICACIÓN -->
+    <section class="visit section" id="visitanos" aria-labelledby="visit-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="visitEyebrow">Visítanos</p>
+          <h2 id="visit-title" data-i18n="visitTitle">Horarios y ubicación</h2>
+        </header>
+        <div class="visit-grid">
+          <div class="hours reveal">
+            <h3 data-i18n="hoursTitle">Horario</h3>
+            <table>
+              <caption class="sr" data-i18n="hoursCap">Horario de apertura por día</caption>
+              <tbody>
+                <tr data-day="1"><th scope="row" data-i18n="mon">Lunes</th><td data-i18n="closed">Cerrado</td></tr>
+                <tr data-day="2"><th scope="row" data-i18n="tue">Martes</th><td>1:00 pm – 10:00 pm</td></tr>
+                <tr data-day="3"><th scope="row" data-i18n="wed">Miércoles</th><td>1:00 pm – 10:00 pm</td></tr>
+                <tr data-day="4"><th scope="row" data-i18n="thu">Jueves</th><td>1:00 pm – 10:00 pm</td></tr>
+                <tr data-day="5"><th scope="row" data-i18n="fri">Viernes</th><td>1:00 pm – 11:00 pm</td></tr>
+                <tr data-day="6"><th scope="row" data-i18n="sat">Sábado</th><td>12:00 pm – 11:00 pm</td></tr>
+                <tr data-day="0"><th scope="row" data-i18n="sun">Domingo</th><td>12:00 pm – 8:00 pm</td></tr>
+              </tbody>
+            </table>
+            <p class="hours-note" data-i18n="hoursNote">Cocina abierta hasta 30 minutos antes del cierre.</p>
+          </div>
+          <div class="map reveal">
+            <div class="map-frame" id="map">
+              <div class="map-facade" aria-hidden="true">
+                <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice"><rect width="400" height="260" fill="#dbe8f3"/><path d="M0 170c60-20 120 10 180-10s120-40 220-20v120H0z" fill="#9ecbe0"/><path d="M-10 90 410 60M120-10l40 280M260-10l-30 280M-10 200l420-70" stroke="#fff" stroke-width="10"/><path d="M-10 140 410 115" stroke="#f7f0e4" stroke-width="16"/></svg>
+                <span class="map-pin"></span>
+              </div>
+              <button class="btn btn-azul map-load" type="button" id="map-load" data-i18n="mapLoad">Ver mapa interactivo</button>
+            </div>
+            <div class="map-info">
+              <p><b data-i18n="addrTitle">Zona Hotelera, Cancún, Q. Roo</b><br><span class="muted" data-i18n="addrNote">Ubicación de ejemplo para esta página de muestra.</span></p>
+              <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Zona+Hotelera+Canc%C3%BAn" target="_blank" rel="noopener" data-i18n="mapOpen">Abrir en Google Maps ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap cta-in reveal">
+        <h2><span data-i18n="ctaT1">¿Mesa para hoy?</span> <em data-i18n="ctaT2">Escríbenos.</em></h2>
+        <p data-i18n="ctaP">Reservas para grupos, cumpleaños y comidas de empresa. Te contestamos en minutos.</p>
+        <a class="btn btn-light js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg><span data-i18n="ctaBook">Reservar por WhatsApp</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div>
+        <p class="footer-brand">Mesa de Marea</p>
+        <p class="muted" data-i18n="footTag">Cocina costera en Cancún. Mariscos frescos todos los días.</p>
+      </div>
+      <p class="credit"><span data-i18n="demo">Página de ejemplo, diseñada por</span> <a href="../../">Alexis Caamal</a>. <span data-i18n="demo2">Mesa de Marea es un negocio ficticio.</span></p>
+      <details class="photo-credits">
+        <summary data-i18n="photos">Créditos de fotos (Unsplash)</summary>
+        <p>Laurentiu Morariu, Shelley M, Carlos Davila Cepeda, sheri silver, Diego Marín, Adri Valls, Diego Arenas de Rodrigo, Oliver Esquivel, The Travel Nook — <a href="https://unsplash.com" target="_blank" rel="noopener">unsplash.com</a></p>
+      </details>
+    </div>
+  </footer>
+
+  <a class="wa-float js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-i18n-aria="waAria">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg>
+    <span class="wa-label" data-i18n="waLabel">¿Reservamos?</span>
+  </a>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada" data-i18n-aria="lbAria">
+    <img src="" alt="" id="lightbox-img">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Cerrar" data-i18n-aria="close">×</button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
