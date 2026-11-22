@@ -1,1 +1,257 @@
-<!doctype html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Norte Fuerza: proyecto de muestra de página web para un gimnasio en Cancún."><meta name="theme-color" content="#141514"><title>Norte Fuerza — Gimnasio</title><link rel="stylesheet" href="./styles.css"><style>.demo-ribbon a{color:inherit}.gym-contact .lime-button{margin-top:12px}</style></head><body class="gimnasio" data-layout="gimnasio"><div class="demo-ribbon"><a href="../../index.html#contacto">PROYECTO DE MUESTRA · ¿QUIERES UNA PÁGINA ASÍ? →</a></div><header class="gym-head"><a class="gym-brand" href="#inicio"><i>//</i>Norte Fuerza<small>GIMNASIO · CANCÚN</small></a><nav aria-label="Navegación principal"><a href="#enfoque">Enfoque</a><a href="#formatos">Planes</a><a href="#contacto">Contacto</a></nav></header><main id="inicio"><section class="gym-hero"><div class="gym-copy"><p class="overline">Gimnasio de fuerza / Cancún</p><h1>Fuerza<br>con <em>propósito.</em></h1><p>Entrena con guía, en grupos pequeños y a tu ritmo.</p><a class="lime-button" href="#formatos">Ver planes <b>&rarr;</b></a></div><img src="./assets/hero.jpg" alt="Atleta entrenando con barra" width="1400" height="933"><div class="movement-line">FUERZA / CONTROL / MOVIMIENTO</div></section><section id="enfoque" class="gym-approach"><p class="overline">ENFOQUE</p><h2>Primero la<br>técnica.</h2><p>Cada clase tiene un coach que corrige tu postura para que avances sin lastimarte.</p><p>Grupos de máximo 10 personas. Tu primera clase es gratis.</p></section><section id="formatos" class="gym-formats"><div><p class="overline">PLANES</p><h2>Encuentra<br>tu ritmo.</h2></div><ol><li><b>01</b><span>Fuerza funcional<small>3 clases por semana · $650 al mes</small></span></li><li><b>02</b><span>Acondicionamiento<small>Clases ilimitadas · $890 al mes</small></span></li><li><b>03</b><span>Movilidad y control<small>2 clases por semana · $450 al mes</small></span></li></ol></section><section id="contacto" class="gym-contact"><div><p class="overline">EL ESPACIO</p><h2>Entrena<br><em>a tu manera.</em></h2></div><img src="./assets/hero.jpg" alt="Zona de pesas del gimnasio" width="1400" height="933" loading="lazy"><div><p>Lunes a viernes · 6:00 am a 10:00 pm<br>Sábado · 8:00 am a 2:00 pm<br>Cancún, Quintana Roo</p><a class="lime-button" href="https://wa.me/529985358145?text=Hola%20Alexis%2C%20vi%20la%20p%C3%A1gina%20de%20muestra%20Norte%20Fuerza%20y%20quiero%20una%20as%C3%AD%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Pedir clase gratis</a></div></section></main><footer><span>Norte Fuerza</span><strong>PROYECTO DE MUESTRA · DISEÑO: ALEXIS CAAMAL</strong></footer><script>document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const target=document.querySelector(a.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth'});history.replaceState(null,'',a.getAttribute('href'));}}));</script></body></html>
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Norte Fuerza — Gimnasio de fuerza y funcional en Cancún</title>
+  <meta name="description" content="Norte Fuerza: gimnasio de fuerza, funcional y movilidad en Cancún. Clases en grupos pequeños con coach, horario de clases, planes mensuales y primera clase gratis por WhatsApp. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta name="theme-color" content="#0e0f0c">
+  <link rel="canonical" href="https://alex-pag.github.io/proyectos/norte-fuerza/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://alex-pag.github.io/proyectos/norte-fuerza/">
+  <meta property="og:title" content="Norte Fuerza — Gimnasio en Cancún">
+  <meta property="og:description" content="Fuerza, funcional y movilidad con coach. Horario de clases, planes y primera clase gratis. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta property="og:image" content="https://alex-pag.github.io/proyectos/norte-fuerza/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230e0f0c'/%3E%3Cpath d='M14 46 30 18h8L22 46zM30 46l16-28h8L38 46z' fill='%23c6f432'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+  <link rel="preload" as="image" href="assets/img/mujerbarra-640.webp" imagesrcset="assets/img/mujerbarra-640.webp 640w, assets/img/mujerbarra-1100.webp 1100w" imagesizes="(min-width: 960px) 55vw, 100vw">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#horario" data-i18n="skip">Saltar al horario de clases</a>
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="brand" href="#inicio" aria-label="Norte Fuerza, inicio"><span class="slash" aria-hidden="true">//</span>NORTE<b>FUERZA</b></a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#disciplinas" data-i18n="navClasses">Disciplinas</a>
+        <a href="#horario" data-i18n="navSchedule">Horario</a>
+        <a href="#planes" data-i18n="navPlans">Planes</a>
+        <a href="#ubicacion" data-i18n="navVisit">Ubicación</a>
+      </nav>
+      <div class="tools">
+        <button class="lang" type="button" id="lang" aria-label="Switch to English"><span class="lang-on">ES</span><span class="lang-off">EN</span></button>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="openMenu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero-img" src="assets/img/mujerbarra-640.webp" srcset="assets/img/mujerbarra-640.webp 640w, assets/img/mujerbarra-1100.webp 1100w" sizes="(min-width: 960px) 55vw, 100vw" width="1100" height="1375" alt="Atleta concentrada levantando una barra con discos en el gimnasio" data-i18n-alt="heroAlt" fetchpriority="high">
+      <div class="wrap hero-in">
+        <p class="status" id="status" hidden><span class="status-dot"></span><span id="status-text"></span></p>
+        <h1><span data-i18n="heroT1">Fuerza</span> <span data-i18n="heroT2">con</span> <span class="lime" data-i18n="heroT3">propósito.</span></h1>
+        <p class="hero-sub" data-i18n="heroSub">Entrena fuerza, funcional y movilidad en grupos de máximo 10 personas, siempre con un coach que corrige tu técnica. Sin máquinas aburridas, sin contratos largos.</p>
+        <div class="hero-cta">
+          <a class="btn btn-lime js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener"><span data-i18n="ctaTrial">Pide tu clase gratis</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12m0 0-5-5m5 5-5 5"/></svg></a>
+          <a class="btn btn-outline" href="#horario" data-i18n="ctaSchedule">Ver horario</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="numbers" aria-label="Norte Fuerza en números" data-i18n-aria="numbersAria">
+      <div class="wrap numbers-in">
+        <div class="reveal"><b class="count" data-to="24">24</b><span data-i18n="n1">clases por semana</span></div>
+        <div class="reveal"><b class="count" data-to="10">10</b><span data-i18n="n2">personas máx. por clase</span></div>
+        <div class="reveal"><b>1<sup data-i18n="n3sup">a</sup></b><span data-i18n="n3">clase gratis</span></div>
+        <div class="reveal"><b>$0</b><span data-i18n="n4">inscripción</span></div>
+      </div>
+    </section>
+
+    <!-- DISCIPLINAS -->
+    <section class="classes section" id="disciplinas" aria-labelledby="cls-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="clsK">Disciplinas</p>
+          <h2 id="cls-title"><span data-i18n="clsT1">Elige cómo</span> <span class="lime" data-i18n="clsT2">quieres moverte.</span></h2>
+        </header>
+        <ul class="cls-grid">
+          <li class="cls reveal">
+            <img src="assets/img/coach-480.webp" srcset="assets/img/coach-480.webp 480w, assets/img/coach-900.webp 900w" sizes="(min-width: 700px) 45vw, 92vw" width="900" height="675" loading="lazy" decoding="async" alt="Coach observando a una mujer que hace sentadilla con barra" data-i18n-alt="c1Alt">
+            <div class="cls-body"><span class="idx">01</span><h3 data-i18n="c1">Fuerza</h3><p data-i18n="c1d">Sentadilla, peso muerto y press con técnica correcta. Subes de peso con un plan, no al azar.</p></div>
+          </li>
+          <li class="cls reveal">
+            <img src="assets/img/ropesmujer-480.webp" srcset="assets/img/ropesmujer-480.webp 480w, assets/img/ropesmujer-900.webp 900w" sizes="(min-width: 700px) 45vw, 92vw" width="900" height="675" loading="lazy" decoding="async" alt="Mujer entrenando con cuerdas de batalla en el gimnasio" data-i18n-alt="c2Alt">
+            <div class="cls-body"><span class="idx">02</span><h3 data-i18n="c2">Funcional</h3><p data-i18n="c2d">Circuitos intensos con cuerdas, cajones y kettlebells. 50 minutos y terminas con todo.</p></div>
+          </li>
+          <li class="cls reveal">
+            <img src="assets/img/swings-480.webp" srcset="assets/img/swings-480.webp 480w, assets/img/swings-900.webp 900w" sizes="(min-width: 700px) 45vw, 92vw" width="900" height="675" loading="lazy" decoding="async" alt="Hombre y mujer levantando kettlebells sobre la cabeza" data-i18n-alt="c3Alt">
+            <div class="cls-body"><span class="idx">03</span><h3 data-i18n="c3">Movilidad</h3><p data-i18n="c3d">Flexibilidad, control y espalda sana. Ideal si pasas el día sentado o vienes empezando.</p></div>
+          </li>
+          <li class="cls reveal">
+            <img src="assets/img/cajon-480.webp" srcset="assets/img/cajon-480.webp 480w, assets/img/cajon-900.webp 900w" sizes="(min-width: 700px) 45vw, 92vw" width="900" height="675" loading="lazy" decoding="async" alt="Dos personas haciendo saltos al cajón de madera" data-i18n-alt="c4Alt">
+            <div class="cls-body"><span class="idx">04</span><h3 data-i18n="c4">Personal</h3><p data-i18n="c4d">Sesiones uno a uno con un plan hecho para ti: bajar de peso, ganar fuerza o volver después de una lesión.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HORARIO DE CLASES -->
+    <section class="schedule section" id="horario" aria-labelledby="sch-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="schK">Horario de clases</p>
+          <h2 id="sch-title"><span data-i18n="schT1">Encuentra</span> <span class="lime" data-i18n="schT2">tu hora.</span></h2>
+        </header>
+        <div class="days reveal" role="tablist" aria-label="Días de la semana" data-i18n-aria="daysAria" id="days"></div>
+        <div class="slots reveal" id="slots" role="tabpanel" aria-live="polite">
+          <!-- Sin JavaScript se muestra el lunes -->
+          <ul>
+            <li><time>06:00</time><b>Fuerza</b><span>Coach Dani</span></li>
+            <li><time>07:00</time><b>Funcional</b><span>Coach Sofi</span></li>
+            <li><time>09:00</time><b>Movilidad</b><span>Coach Sofi</span></li>
+            <li><time>18:00</time><b>Fuerza</b><span>Coach Dani</span></li>
+            <li><time>19:00</time><b>Funcional</b><span>Coach Lalo</span></li>
+            <li><time>20:00</time><b>Funcional</b><span>Coach Lalo</span></li>
+          </ul>
+        </div>
+        <p class="note" data-i18n="schNote">Clases de 50 minutos. Aparta tu lugar por WhatsApp. Coaches ficticios para esta página de muestra.</p>
+      </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="plans section" id="planes" aria-labelledby="plans-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="plK">Planes</p>
+          <h2 id="plans-title"><span data-i18n="plT1">Sin letras</span> <span class="lime" data-i18n="plT2">chiquitas.</span></h2>
+          <p class="sec-sub" data-i18n="plSub">Pagas mes a mes. Sin inscripción y sin contrato. Cancela cuando quieras.</p>
+        </header>
+        <ul class="plan-grid">
+          <li class="plan reveal">
+            <h3 data-i18n="p1">Básico</h3>
+            <p class="price"><b>$450</b><span data-i18n="perMonth">/mes</span></p>
+            <ul class="feat"><li data-i18n="p1a">2 clases por semana</li><li data-i18n="p1b">Movilidad o funcional</li><li data-i18n="p1c">App con tu progreso</li></ul>
+            <a class="btn btn-outline js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener" data-i18n="choose">Lo quiero</a>
+          </li>
+          <li class="plan plan-hot reveal">
+            <span class="badge" data-i18n="popular">Más elegido</span>
+            <h3 data-i18n="p2">Ilimitado</h3>
+            <p class="price"><b>$890</b><span data-i18n="perMonth">/mes</span></p>
+            <ul class="feat"><li data-i18n="p2a">Todas las clases que quieras</li><li data-i18n="p2b">Fuerza, funcional y movilidad</li><li data-i18n="p2c">Evaluación física cada mes</li><li data-i18n="p2d">Acceso a área libre</li></ul>
+            <a class="btn btn-lime js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener" data-i18n="choose">Lo quiero</a>
+          </li>
+          <li class="plan reveal">
+            <h3 data-i18n="p3">Fuerza</h3>
+            <p class="price"><b>$650</b><span data-i18n="perMonth">/mes</span></p>
+            <ul class="feat"><li data-i18n="p3a">3 clases por semana</li><li data-i18n="p3b">Programa de fuerza de 8 semanas</li><li data-i18n="p3c">Registro de tus marcas</li></ul>
+            <a class="btn btn-outline js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener" data-i18n="choose">Lo quiero</a>
+          </li>
+        </ul>
+        <p class="plans-foot"><span data-i18n="personal">Entrenamiento personal:</span> <b>$350</b> <span data-i18n="perSession">por sesión · paquete de 10 sesiones: $3,000</span></p>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery section" aria-labelledby="gal-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker" data-i18n="galK">El box</p>
+          <h2 id="gal-title"><span data-i18n="galT1">Aquí se</span> <span class="lime" data-i18n="galT2">suda.</span></h2>
+        </header>
+        <ul class="gal">
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/bw-800.webp"><img src="assets/img/bw-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Hombre haciendo dominadas en una barra, visto de espaldas" data-i18n-alt="g1"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/turkish-800.webp"><img src="assets/img/turkish-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Atleta haciendo levantamiento turco con kettlebell" data-i18n-alt="g2"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/pesas2-800.webp"><img src="assets/img/pesas2-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Hombre tatuado levantando dos kettlebells del piso" data-i18n-alt="g3"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/dominadas-800.webp"><img src="assets/img/dominadas-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Mujer subiendo a una barra durante un entrenamiento funcional" data-i18n-alt="g4"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/sala-800.webp"><img src="assets/img/sala-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Sala de entrenamiento oscura con máquinas y luz lineal en el techo" data-i18n-alt="g5"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/equipo-800.webp"><img src="assets/img/equipo-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Rack con barras y discos de pesas" data-i18n-alt="g6"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ENFOQUE + RESEÑAS -->
+    <section class="method section" aria-labelledby="met-title">
+      <div class="wrap method-in">
+        <figure class="method-media reveal">
+          <img src="assets/img/peso-500.webp" srcset="assets/img/peso-500.webp 500w, assets/img/peso-900.webp 900w" sizes="(min-width: 960px) 40vw, 92vw" width="900" height="900" loading="lazy" decoding="async" alt="Persona preparándose para levantar una barra cargada desde el piso" data-i18n-alt="metAlt">
+        </figure>
+        <div class="method-copy reveal">
+          <p class="kicker" data-i18n="metK">Cómo entrenamos</p>
+          <h2 id="met-title"><span data-i18n="metT1">Primero la</span> <span class="lime" data-i18n="metT2">técnica.</span></h2>
+          <ol class="steps">
+            <li><b>01</b><span data-i18n="st1">Evaluación gratis el primer día para conocer tu nivel.</span></li>
+            <li><b>02</b><span data-i18n="st2">Un plan con metas claras para las próximas 8 semanas.</span></li>
+            <li><b>03</b><span data-i18n="st3">Coach en cada clase que corrige tu postura.</span></li>
+            <li><b>04</b><span data-i18n="st4">Medimos tu progreso cada mes para que veas resultados.</span></li>
+          </ol>
+        </div>
+      </div>
+      <div class="wrap">
+        <ul class="quotes">
+          <li class="reveal"><blockquote data-i18n="r1">“En 3 meses subí mi sentadilla de 40 a 80 kilos sin lastimarme. Los coaches sí te corrigen.”</blockquote><p><b>Andrea S.</b> · ★★★★★</p></li>
+          <li class="reveal"><blockquote data-i18n="r2">“Grupos pequeños de verdad. Nunca he tenido que esperar un rack.”</blockquote><p><b>Óscar M.</b> · ★★★★★</p></li>
+          <li class="reveal"><blockquote>“Dropped in during my trip to Cancún. Great coaching, great vibe, first class free.”</blockquote><p><b>Jenna W.</b> · ★★★★★</p></li>
+        </ul>
+        <p class="note" data-i18n="revNote">Reseñas de ejemplo para esta página de muestra.</p>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN -->
+    <section class="visit section" id="ubicacion" aria-labelledby="visit-title">
+      <div class="wrap visit-in">
+        <div class="reveal">
+          <p class="kicker" data-i18n="visK">Ubicación</p>
+          <h2 id="visit-title"><span data-i18n="visT1">Te vemos</span> <span class="lime" data-i18n="visT2">en el box.</span></h2>
+          <dl class="hours">
+            <div data-days="1,2,3,4,5"><dt data-i18n="hw">Lunes a viernes</dt><dd>6:00 – 22:00</dd></div>
+            <div data-days="6"><dt data-i18n="hs">Sábado</dt><dd>7:00 – 15:00</dd></div>
+            <div data-days="0"><dt data-i18n="hd">Domingo</dt><dd><span data-i18n="hdv">Área libre</span> 8:00 – 13:00</dd></div>
+          </dl>
+          <ul class="perks"><li data-i18n="k1">Regaderas y lockers</li><li data-i18n="k2">Estacionamiento</li><li data-i18n="k3">Agua purificada</li></ul>
+          <p class="addr"><b data-i18n="addr">Av. Huayacán, Cancún, Q. Roo</b><br><span data-i18n="addrNote">Ubicación de ejemplo para esta página de muestra.</span></p>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Huayac%C3%A1n+Canc%C3%BAn" target="_blank" rel="noopener" data-i18n="mapOpen">Cómo llegar ↗</a>
+        </div>
+        <div class="map reveal" id="map">
+          <div class="map-facade" aria-hidden="true">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#181a15"/><path d="M-20 240 420 40M-20 120 420 160M140-20 100 320M300-20 340 320" stroke="#2c3027" stroke-width="16"/><path d="M-20 200 420 90" stroke="#3a3f33" stroke-width="26"/></svg>
+            <span class="map-pin"></span>
+          </div>
+          <button class="btn btn-lime map-load" type="button" id="map-load" data-i18n="mapLoad">Ver mapa</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap cta-in reveal">
+        <h2><span data-i18n="ctaT1">Tu primera clase</span> <span data-i18n="ctaT2">va por nuestra cuenta.</span></h2>
+        <a class="btn btn-dark js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener"><svg class="wa-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg><span data-i18n="ctaWa">Apartar por WhatsApp</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="brand" href="#inicio" aria-label="Norte Fuerza, volver arriba" data-i18n-aria="toTop"><span class="slash" aria-hidden="true">//</span>NORTE<b>FUERZA</b></a>
+      <p class="credit"><span data-i18n="demo">Página de ejemplo, diseñada por</span> <a href="../../">Alexis Caamal</a>. <span data-i18n="demo2">Norte Fuerza es un negocio ficticio.</span></p>
+      <details class="photo-credits">
+        <summary data-i18n="photos">Créditos de fotos (Unsplash)</summary>
+        <p>Rodrigo Rodrigues | WOLF Λ R T, Vitaly Gariev, Meghan Holmes, Victor Freitas, Edgar Chaparro, Alonso Reyes, Andres Paez, Salman Sidheek, Tyler Raye — <a href="https://unsplash.com" target="_blank" rel="noopener">unsplash.com</a></p>
+      </details>
+    </div>
+  </footer>
+
+  <a class="wa-float js-wa" href="https://wa.me/529985358145" target="_blank" rel="noopener" aria-label="Pedir clase gratis por WhatsApp" data-i18n-aria="waAria">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg>
+  </a>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada" data-i18n-aria="lbAria">
+    <img src="" alt="" id="lightbox-img">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Cerrar" data-i18n-aria="close">×</button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
