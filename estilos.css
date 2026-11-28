@@ -192,8 +192,9 @@ em{font-style:italic;color:var(--coral)}
   .hero-in{grid-template-columns:1.1fr .9fr;align-items:center}
   .hero-cta .btn{flex:0 0 auto}
   .section{padding:104px 0}
-  .grid-projects{grid-template-columns:repeat(4,1fr)}
-  .card-shot{height:300px}
+  .grid-projects{grid-template-columns:repeat(3,1fr);gap:26px}
+  .card-shot{height:340px}
+  .card-shot img{width:62%}
   .feature{grid-template-columns:1.2fr .8fr;padding:44px}
   .steps{grid-template-columns:repeat(4,1fr)}
   .steps li{grid-template-columns:1fr}

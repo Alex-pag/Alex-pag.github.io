@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https://www.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <title>El Trompito — Tacos al pastor en Cancún · Pide por WhatsApp</title>
+  <meta name="description" content="El Trompito: tacos al pastor del trompo, suadero, gringas y salsas de la casa en Cancún. Arma tu pedido con precios, mándalo por WhatsApp y pasa por él o recíbelo en casa. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta name="theme-color" content="#1b1410">
+  <link rel="canonical" href="https://alex-pag.github.io/proyectos/el-trompito/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://alex-pag.github.io/proyectos/el-trompito/">
+  <meta property="og:title" content="El Trompito — Tacos al pastor en Cancún">
+  <meta property="og:description" content="Arma tu pedido de tacos y mándalo por WhatsApp. Menú con precios, salsas, promos y horario. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta property="og:image" content="https://alex-pag.github.io/proyectos/el-trompito/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d62c1f'/%3E%3Cpath d='M20 14h24l-6 34h-12z' fill='%23ffc233'/%3E%3Cpath d='M32 8v48' stroke='%231b1410' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;600;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/trompo-640.webp" imagesrcset="assets/img/trompo-640.webp 640w, assets/img/trompo-1100.webp 1100w" imagesizes="(min-width: 960px) 44vw, 100vw">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#menu" data-i18n="skip">Saltar al menú</a>
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="brand" href="#inicio" aria-label="El Trompito, inicio">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 9h16l-4 21h-8z" fill="#ffc233"/><path d="M14 15h12M13 21h13" stroke="#b81f14" stroke-width="2"/><path d="M20 5v31" stroke="#fbf1de" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <span>El Trompito<small data-i18n="brandSub">Taquería · Cancún</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#menu" data-i18n="navMenu">Menú</a>
+        <a href="#salsas" data-i18n="navSalsas">Salsas</a>
+        <a href="#promos" data-i18n="navPromos">Promos</a>
+        <a href="#visitanos" data-i18n="navVisit">Visítanos</a>
+      </nav>
+      <div class="tools">
+        <button class="lang" type="button" id="lang" aria-label="Switch to English"><span class="lang-on">ES</span><span class="lang-off">EN</span></button>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="openMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="picado" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="status" id="status" hidden><span class="status-dot"></span><span id="status-text"></span></p>
+          <h1><span data-i18n="heroT1">Tacos al pastor</span> <em data-i18n="heroT2">del trompo a tu mesa.</em></h1>
+          <p class="hero-sub" data-i18n="heroSub">Tortilla hecha a mano, piña asada y salsas de la casa. Arma tu pedido aquí, mándalo por WhatsApp y pasa por él o te lo llevamos.</p>
+          <div class="hero-cta">
+            <a class="btn btn-maiz" href="#menu"><span data-i18n="ctaOrder">Armar mi pedido</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12m0 0-5-5m5 5 5-5"/></svg></a>
+            <a class="btn btn-ghost" href="#visitanos" data-i18n="ctaVisit">Cómo llegar</a>
+          </div>
+          <ul class="hero-facts">
+            <li><b data-i18n="hf1">Desde $22</b><span data-i18n="hf1b">por taco</span></li>
+            <li><b data-i18n="hf2">Hasta 3 am</b><span data-i18n="hf2b">viernes y sábado</span></li>
+            <li><b data-i18n="hf3">A domicilio</b><span data-i18n="hf3b">en la zona centro</span></li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/img/trompo-640.webp" srcset="assets/img/trompo-640.webp 640w, assets/img/trompo-1100.webp 1100w" sizes="(min-width: 960px) 44vw, 100vw" width="1100" height="1375" alt="Taquero rebanando carne al pastor del trompo junto a la flama" data-i18n-alt="heroAlt" fetchpriority="high">
+          <figcaption class="sticker"><span data-i18n="sticker1">Pastor</span><b>$22</b></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MENÚ + ARMADOR DE PEDIDO -->
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="menuK">El menú</p>
+          <h2 id="menu-title" data-i18n="menuT">Arma tu orden</h2>
+          <p class="sec-sub" data-i18n="menuSub">Toca + para agregar. Al final te mostramos el total y lo mandas por WhatsApp. Precios en pesos.</p>
+        </header>
+
+        <div class="menu-cols">
+          <div class="menu-group reveal">
+            <h3 data-i18n="gTacos">Tacos</h3>
+            <ul class="items">
+              <li class="item" data-id="pastor" data-price="22">
+                <img src="assets/img/pastor-320.webp" srcset="assets/img/pastor-320.webp 320w, assets/img/pastor-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Tacos al pastor con piña, cilantro y cebolla" data-i18n-alt="iPastorAlt">
+                <div class="item-body"><p class="item-name"><span data-i18n="iPastor">Pastor</span> <span class="tag-hot" data-i18n="fav">El favorito</span></p><p class="item-desc" data-i18n="iPastorD">Del trompo, con piña asada, cebolla y cilantro.</p><p class="item-price">$22</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item" data-id="suadero" data-price="24">
+                <img src="assets/img/suadero-320.webp" srcset="assets/img/suadero-320.webp 320w, assets/img/suadero-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Tacos de suadero sobre tabla de madera con limones" data-i18n-alt="iSuaderoAlt">
+                <div class="item-body"><p class="item-name" data-i18n="iSuadero">Suadero</p><p class="item-desc" data-i18n="iSuaderoD">Suave y doradito en su punto, estilo CDMX.</p><p class="item-price">$24</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item" data-id="bistec" data-price="24">
+                <img src="assets/img/bistec-320.webp" srcset="assets/img/bistec-320.webp 320w, assets/img/bistec-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Tacos de bistec con cebolla y cilantro en caja para llevar" data-i18n-alt="iBistecAlt">
+                <div class="item-body"><p class="item-name" data-i18n="iBistec">Bistec</p><p class="item-desc" data-i18n="iBistecD">Res a la plancha, picadita al momento.</p><p class="item-price">$24</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item" data-id="campechano" data-price="26">
+                <img src="assets/img/campechano-320.webp" srcset="assets/img/campechano-320.webp 320w, assets/img/campechano-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Plato con tacos campechanos y salsa" data-i18n-alt="iCampechanoAlt">
+                <div class="item-body"><p class="item-name" data-i18n="iCampechano">Campechano</p><p class="item-desc" data-i18n="iCampechanoD">Bistec con longaniza. Para los que no se deciden.</p><p class="item-price">$26</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="menu-group reveal">
+            <h3 data-i18n="gEsp">Especialidades</h3>
+            <ul class="items">
+              <li class="item" data-id="gringa" data-price="65">
+                <img src="assets/img/gringa-320.webp" srcset="assets/img/gringa-320.webp 320w, assets/img/gringa-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Gringa de pastor cortada en triángulos sobre papel de cuadros" data-i18n-alt="iGringaAlt">
+                <div class="item-body"><p class="item-name" data-i18n="iGringa">Gringa de pastor</p><p class="item-desc" data-i18n="iGringaD">Tortilla de harina, queso derretido y pastor.</p><p class="item-price">$65</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item" data-id="dorados" data-price="75">
+                <img src="assets/img/dorados-320.webp" srcset="assets/img/dorados-320.webp 320w, assets/img/dorados-640.webp 640w" sizes="96px" width="320" height="320" loading="lazy" decoding="async" alt="Cuatro tacos dorados con salsa sobre una mesa oscura" data-i18n-alt="iDoradosAlt">
+                <div class="item-body"><p class="item-name" data-i18n="iDorados">Tacos de costra (3)</p><p class="item-desc" data-i18n="iDoradosD">Queso dorado en el comal como tortilla. Crujientes.</p><p class="item-price">$75</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item no-img" data-id="volcan" data-price="35">
+                <div class="item-body"><p class="item-name" data-i18n="iVolcan">Volcán</p><p class="item-desc" data-i18n="iVolcanD">Tostada con queso gratinado y tu carne favorita.</p><p class="item-price">$35</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+            </ul>
+
+            <h3 data-i18n="gDrinks">Bebidas</h3>
+            <ul class="items">
+              <li class="item no-img" data-id="agua" data-price="25">
+                <div class="item-body"><p class="item-name" data-i18n="iAgua">Agua fresca (vaso)</p><p class="item-desc" data-i18n="iAguaD">Horchata, jamaica o tamarindo. Litro: $45.</p><p class="item-price">$25</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+              <li class="item no-img" data-id="refresco" data-price="28">
+                <div class="item-body"><p class="item-name" data-i18n="iRefresco">Refresco de vidrio</p><p class="item-desc" data-i18n="iRefrescoD">Bien frío.</p><p class="item-price">$28</p></div>
+                <div class="stepper"><button type="button" class="minus" aria-label="Quitar uno" data-i18n-aria="minus">−</button><output>0</output><button type="button" class="plus" aria-label="Agregar uno" data-i18n-aria="plus">+</button></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SALSAS -->
+    <section class="salsas section" id="salsas" aria-labelledby="salsas-title">
+      <div class="wrap salsas-in">
+        <figure class="salsas-media reveal">
+          <img src="assets/img/salsas-480.webp" srcset="assets/img/salsas-480.webp 480w, assets/img/salsas-900.webp 900w" sizes="(min-width: 960px) 42vw, 92vw" width="900" height="675" loading="lazy" decoding="async" alt="Plato de totopos con salsa verde, salsa roja, guacamole y crema" data-i18n-alt="salsasAlt">
+        </figure>
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="salsasK">Barra de salsas</p>
+          <h2 id="salsas-title"><span data-i18n="salsasT1">Pica poquito</span> <em data-i18n="salsasT2">o pica rico.</em></h2>
+          <p class="sec-sub" data-i18n="salsasSub">Todas hechas aquí cada tarde. Sírvete las que quieras.</p>
+          <ul class="heat">
+            <li><span class="salsa-name" data-i18n="s1">Verde cruda</span><span class="meter" role="img" aria-label="Picor 1 de 4" data-i18n-aria="h1"><i class="on"></i><i></i><i></i><i></i></span></li>
+            <li><span class="salsa-name" data-i18n="s2">Guacamole taquero</span><span class="meter" role="img" aria-label="Picor 1 de 4" data-i18n-aria="h1"><i class="on"></i><i></i><i></i><i></i></span></li>
+            <li><span class="salsa-name" data-i18n="s3">Roja de árbol</span><span class="meter" role="img" aria-label="Picor 3 de 4" data-i18n-aria="h3"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li><span class="salsa-name" data-i18n="s4">Habanero con cebolla morada</span><span class="meter" role="img" aria-label="Picor 4 de 4" data-i18n-aria="h4"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMOS -->
+    <section class="promos section" id="promos" aria-labelledby="promos-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="promosK">Promos de la semana</p>
+          <h2 id="promos-title" data-i18n="promosT">Pa’ que rinda</h2>
+        </header>
+        <ul class="promo-grid">
+          <li class="promo reveal"><span class="promo-day" data-i18n="p1d">Martes</span><b class="promo-big">2×1</b><p data-i18n="p1">En tacos al pastor de 7 a 10 pm.</p></li>
+          <li class="promo promo-red reveal"><span class="promo-day" data-i18n="p2d">Diario</span><b class="promo-big">$119</b><p data-i18n="p2">Combo Trompito: 5 de pastor + agua fresca.</p></li>
+          <li class="promo reveal"><span class="promo-day" data-i18n="p3d">Domingo</span><b class="promo-big">$320</b><p data-i18n="p3">Kilo de pastor con tortillas, salsas y piña para la familia.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery section" aria-labelledby="gal-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="galK">De noche se antoja más</p>
+          <h2 id="gal-title" data-i18n="galT">La taquería</h2>
+        </header>
+        <ul class="gal">
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-mano-800.webp"><img src="assets/img/g-mano-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Mano sosteniendo un taco con cebolla y cilantro" data-i18n-alt="g1"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-neon-800.webp"><img src="assets/img/g-neon-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Letrero de neón rojo en una pared oscura de la taquería" data-i18n-alt="g2"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-cuatro-800.webp"><img src="assets/img/g-cuatro-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Tacos dorados servidos con salsa en una mesa iluminada" data-i18n-alt="g3"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-salsa-800.webp"><img src="assets/img/g-salsa-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Salsa roja, totopos y chiles sobre una mesa oscura" data-i18n-alt="g4"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-consome-800.webp"><img src="assets/img/g-consome-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Orden de tacos para llevar con consomé" data-i18n-alt="g5"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-jarras-800.webp"><img src="assets/img/g-jarras-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Jarras y vasos de aguas frescas de colores" data-i18n-alt="g6"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section class="reviews section" aria-labelledby="rev-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="revK">Reseñas</p>
+          <h2 id="rev-title" data-i18n="revT">Lo que dice la banda</h2>
+          <p class="note" data-i18n="revNote">Reseñas de ejemplo para esta página de muestra.</p>
+        </header>
+        <ul class="rev-list">
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote data-i18n="r1">“El pastor sale directo del trompo y la salsa de habanero está brava. Pedí por WhatsApp y en 20 minutos lo tenía.”</blockquote><p class="who"><b>Karla R.</b> · SM 23</p></li>
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote>“Best tacos al pastor we found in Cancún. The menu is in English and ordering was super easy.”</blockquote><p class="who"><b>Tom &amp; Ellie</b> · UK</p></li>
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote data-i18n="r3">“El kilo del domingo alcanza para toda la familia. Ya es tradición.”</blockquote><p class="who"><b>Don Rubén</b> · Cancún</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VISÍTANOS -->
+    <section class="visit section" id="visitanos" aria-labelledby="visit-title">
+      <div class="wrap visit-in">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="visitK">Visítanos</p>
+          <h2 id="visit-title" data-i18n="visitT">Aquí está el trompo</h2>
+          <dl class="hours">
+            <div data-days="1,2,3,4"><dt data-i18n="hd1">Lunes a jueves</dt><dd>6:00 pm – 1:00 am</dd></div>
+            <div data-days="5,6"><dt data-i18n="hd2">Viernes y sábado</dt><dd>6:00 pm – 3:00 am</dd></div>
+            <div data-days="0"><dt data-i18n="hd3">Domingo</dt><dd>2:00 pm – 12:00 am</dd></div>
+          </dl>
+          <p class="addr"><b data-i18n="addr">Av. Kabah, Cancún, Q. Roo</b><br><span data-i18n="addrNote">Ubicación de ejemplo para esta página de muestra.</span></p>
+          <ul class="perks"><li data-i18n="k1">Para llevar</li><li data-i18n="k2">A domicilio</li><li data-i18n="k3">Efectivo y tarjeta</li><li data-i18n="k4">Estacionamiento</li></ul>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Kabah+Canc%C3%BAn" target="_blank" rel="noopener noreferrer" data-i18n="mapOpen">Abrir en Google Maps ↗</a>
+        </div>
+        <div class="map reveal" id="map">
+          <div class="map-facade" aria-hidden="true">
+            <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#2a201a"/><path d="M-20 70 420 120M-20 230 420 180M110-20 80 320M290-20 320 320" stroke="#3a2d25" stroke-width="16"/><path d="M-20 150 420 150" stroke="#4a3a2f" stroke-width="26"/></svg>
+            <span class="map-pin"></span>
+          </div>
+          <button class="btn btn-maiz map-load" type="button" id="map-load" data-i18n="mapLoad">Ver mapa</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="picado picado-bottom" aria-hidden="true"></div>
+      <div class="wrap cta-in reveal">
+        <h2><span data-i18n="ctaT1">¿Se te antojaron?</span> <em data-i18n="ctaT2">Pídelos ya.</em></h2>
+        <a class="btn btn-maiz" href="#menu" data-i18n="ctaBtn">Armar mi pedido</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="brand" href="#inicio" aria-label="El Trompito, volver arriba" data-i18n-aria="toTop">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20"/><path d="M12 9h16l-4 21h-8z" fill="#ffc233"/><path d="M14 15h12M13 21h13" stroke="#b81f14" stroke-width="2"/><path d="M20 5v31" stroke="#fbf1de" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <span>El Trompito<small data-i18n="brandSub">Taquería · Cancún</small></span>
+      </a>
+      <p class="credit"><span data-i18n="demo">Página de ejemplo, diseñada por</span> <a href="../../">Alexis Caamal</a>. <span data-i18n="demo2">El Trompito es un negocio ficticio.</span></p>
+      <details class="photo-credits">
+        <summary data-i18n="photos">Créditos de fotos (Unsplash)</summary>
+        <p>Francis Ledger, Federico Ramirez, Frankie Lopez, Joshua Soliz, We The Creators, Abdullah Guc, Angelica Hasbon, Omkar Ambre, Hybrid Storytellers, Sergey Kotenev — <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">unsplash.com</a></p>
+      </details>
+    </div>
+  </footer>
+
+  <!-- Barra de pedido (aparece al agregar algo) -->
+  <div class="orderbar" id="orderbar" hidden>
+    <button type="button" class="orderbar-btn" id="open-order">
+      <span class="ob-count" id="ob-count">0</span>
+      <span class="ob-label" data-i18n="obLabel">Ver mi pedido</span>
+      <b class="ob-total" id="ob-total">$0</b>
+    </button>
+  </div>
+
+  <a class="wa-float js-wa" id="wa-float" href="https://wa.me/529985358145" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" data-i18n-aria="waAria">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg>
+  </a>
+
+  <!-- Resumen del pedido -->
+  <dialog class="sheet" id="order" aria-labelledby="order-title">
+    <div class="sheet-in">
+      <div class="sheet-head"><h2 id="order-title" data-i18n="orderT">Tu pedido</h2><button type="button" class="sheet-close" id="close-order" aria-label="Cerrar" data-i18n-aria="close">×</button></div>
+      <ul class="sheet-list" id="sheet-list"></ul>
+      <p class="sheet-total"><span data-i18n="total">Total</span> <b id="sheet-total">$0</b></p>
+      <fieldset class="mode">
+        <legend data-i18n="modeL">¿Cómo lo quieres?</legend>
+        <label><input type="radio" name="mode" value="pickup" checked> <span data-i18n="modePick">Paso por él</span></label>
+        <label><input type="radio" name="mode" value="delivery"> <span data-i18n="modeDel">A domicilio</span></label>
+      </fieldset>
+      <label class="field"><span data-i18n="nameL">Tu nombre</span><input type="text" id="cust-name" autocomplete="given-name" maxlength="40"></label>
+      <label class="field"><span data-i18n="notesL">Notas (sin cebolla, dirección…)</span><textarea id="cust-notes" rows="2" maxlength="200"></textarea></label>
+      <a class="btn btn-wa" id="send-order" href="https://wa.me/529985358145" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg><span data-i18n="send">Enviar pedido por WhatsApp</span></a>
+      <p class="sheet-note" data-i18n="sheetNote">Página de ejemplo: el pedido llega a Alexis Caamal, el diseñador, no a una taquería real.</p>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada" data-i18n-aria="lbAria">
+    <img src="" alt="" id="lightbox-img">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Cerrar" data-i18n-aria="close">×</button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
