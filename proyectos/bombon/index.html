@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https://www.google.com; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <title>Bombón — Frappés y malteadas en Cancún · Arma el tuyo y pide por WhatsApp</title>
+  <meta name="description" content="Bombón: frappés y malteadas en Cancún. Arma tu frappé con tu sabor, tamaño, leche y toppings, mira el precio al instante y pídelo por WhatsApp. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta name="theme-color" content="#ff4f93">
+  <link rel="canonical" href="https://alex-pag.github.io/proyectos/bombon/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://alex-pag.github.io/proyectos/bombon/">
+  <meta property="og:title" content="Bombón — Frappés y malteadas en Cancún">
+  <meta property="og:description" content="Arma tu frappé: sabor, tamaño, leche y toppings. Pídelo por WhatsApp. Página de ejemplo diseñada por Alexis Caamal.">
+  <meta property="og:image" content="https://alex-pag.github.io/proyectos/bombon/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='20' fill='%23ff4f93'/%3E%3Cpath d='M20 26h24l-3 26H23z' fill='%23fff'/%3E%3Cpath d='M18 26c0-8 6-13 14-13s14 5 14 13z' fill='%23ffd3e4'/%3E%3Cpath d='M36 8l-3 18' stroke='%237a1846' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="preload" as="image" href="assets/img/hero-640.webp" imagesrcset="assets/img/hero-640.webp 640w, assets/img/hero-1100.webp 1100w" imagesizes="(min-width: 960px) 42vw, 84vw">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#menu" data-i18n="skip">Saltar al menú</a>
+
+  <header class="header">
+    <div class="wrap header-in">
+      <a class="brand" href="#inicio" aria-label="Bombón, inicio">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14"/><path d="M13 18h18l-2.4 19H15.4z" fill="#fff"/><path d="M11.5 18c0-6 4.6-10 10.5-10s10.5 4 10.5 10z" fill="#ffd3e4"/><path d="M25.5 4.5 23 18" stroke="#7a1846" stroke-width="2.4" stroke-linecap="round"/><circle cx="17" cy="13" r="1.4" fill="#ff4f93"/><circle cx="26" cy="12" r="1.4" fill="#7ad3c4"/><circle cx="21" cy="15" r="1.4" fill="#ffc24b"/></svg>
+        <span>Bombón<small data-i18n="brandSub">Frappés y malteadas</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#menu" data-i18n="navMenu">Menú</a>
+        <a href="#arma" data-i18n="navBuild">Arma el tuyo</a>
+        <a href="#promos" data-i18n="navPromos">Promos</a>
+        <a href="#visitanos" data-i18n="navVisit">Visítanos</a>
+      </nav>
+      <div class="tools">
+        <button class="lang" type="button" id="lang" aria-label="Switch to English"><span class="lang-on">ES</span><span class="lang-off">EN</span></button>
+        <button class="cart-btn" type="button" id="cart-btn" aria-label="Ver mi pedido" data-i18n-aria="cartAria">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1.3 12.2a1 1 0 0 1-1 .8H8.3a1 1 0 0 1-1-.8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú" data-i18n-aria="openMenu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="sprinkles" aria-hidden="true"></div>
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="status" id="status" hidden><span class="status-dot"></span><span id="status-text"></span></p>
+          <h1><span data-i18n="heroT1">Frappés tan ricos</span> <em data-i18n="heroT2">que se te antojan dos.</em></h1>
+          <p class="hero-sub" data-i18n="heroSub">Fresas de verdad, crema batida hecha aquí y toppings sin límite. Elige uno del menú o arma el tuyo y pídelo por WhatsApp.</p>
+          <div class="hero-cta">
+            <a class="btn btn-pink" href="#arma"><span data-i18n="ctaBuild">Armar mi frappé</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12m0 0-5-5m5 5 5-5"/></svg></a>
+            <a class="btn btn-white" href="#menu" data-i18n="ctaMenu">Ver el menú</a>
+          </div>
+          <ul class="bubbles" aria-label="Sabores favoritos" data-i18n-aria="flavorsAria">
+            <li style="--c:#ff7aa8" data-i18n="fl1">Fresa</li>
+            <li style="--c:#b89be0" data-i18n="fl2">Taro</li>
+            <li style="--c:#e9c79a" data-i18n="fl3">Mazapán</li>
+            <li style="--c:#7b4a32" data-i18n="fl4">Chocolate</li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <div class="blob"><img src="assets/img/hero-640.webp" srcset="assets/img/hero-640.webp 640w, assets/img/hero-1100.webp 1100w" sizes="(min-width: 960px) 42vw, 84vw" width="1100" height="1375" alt="Frappé rosa en vaso alto con crema batida y chispas de colores" data-i18n-alt="heroAlt" fetchpriority="high"></div>
+          <svg class="badge" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="bcirc" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><path class="badge-bg" d="M60 4l9 9 12-4 4 12 12 4-4 12 9 9-9 9 4 12-12 4-4 12-12-4-9 9-9-9-12 4-4-12-12-4 4-12-9-9 9-9-4-12 12-4 4-12 12 4z"/><text><textPath href="#bcirc" id="badge-text">¡FAVORITO! · UNICORNIO · ¡FAVORITO! ·</textPath></text><text class="badge-mid" x="60" y="68" text-anchor="middle">$69</text></svg>
+        </figure>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c90-30 180-30 270 0s180 30 270 0 180-30 270 0 180 30 270 0 180-30 270 0 90 15 90 15v35H0z"/></svg>
+    </section>
+
+    <!-- MENÚ -->
+    <section class="menu section" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="menuK">Los favoritos</p>
+          <h2 id="menu-title"><span data-i18n="menuT1">Nuestro</span> <em data-i18n="menuT2">menú rosa</em></h2>
+          <p class="sec-sub" data-i18n="menuSub">Chico 12 oz o grande 16 oz. Todos llevan crema batida. Precios en pesos.</p>
+        </header>
+        <ul class="drinks">
+          <li class="drink reveal" data-id="fresas" data-price-s="65" data-price-l="79">
+            <div class="drink-img"><img src="assets/img/m-fresas-360.webp" srcset="assets/img/m-fresas-360.webp 360w, assets/img/m-fresas-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Malteada de fresa en vaso alto con fresas frescas alrededor" data-i18n-alt="dFresasAlt"><span class="ribbon" data-i18n="new">Nuevo</span></div>
+            <h3 class="drink-name" data-i18n="dFresas">Fresas con crema</h3>
+            <p data-i18n="dFresasD">Fresas naturales, crema dulce y un toque de vainilla.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$65</b>
+              <button type="button" class="add" aria-label="Agregar Fresas con crema" data-i18n-aria="addFresas">+</button>
+            </div>
+          </li>
+          <li class="drink reveal" data-id="unicornio" data-price-s="69" data-price-l="85">
+            <div class="drink-img"><img src="assets/img/m-unicornio-360.webp" srcset="assets/img/m-unicornio-360.webp 360w, assets/img/m-unicornio-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Frappé rosa con crema batida y chispas de colores" data-i18n-alt="dUniAlt"><span class="ribbon" data-i18n="top">Más pedido</span></div>
+            <h3 class="drink-name" data-i18n="dUni">Unicornio</h3>
+            <p data-i18n="dUniD">Vainilla con fresa, crema batida y chispas de colores.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$69</b>
+              <button type="button" class="add" aria-label="Agregar Unicornio" data-i18n-aria="addUni">+</button>
+            </div>
+          </li>
+          <li class="drink reveal" data-id="cheesecake" data-price-s="72" data-price-l="88">
+            <div class="drink-img"><img src="assets/img/m-cheesecake-360.webp" srcset="assets/img/m-cheesecake-360.webp 360w, assets/img/m-cheesecake-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Frappé rosa con crema y salsa de fresa sobre fondo oscuro" data-i18n-alt="dCheeseAlt"></div>
+            <h3 class="drink-name" data-i18n="dCheese">Cheesecake de fresa</h3>
+            <p data-i18n="dCheeseD">Queso crema, mermelada de fresa y galleta molida.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$72</b>
+              <button type="button" class="add" aria-label="Agregar Cheesecake de fresa" data-i18n-aria="addCheese">+</button>
+            </div>
+          </li>
+          <li class="drink reveal" data-id="rosa" data-price-s="59" data-price-l="72">
+            <div class="drink-img"><img src="assets/img/m-rosa-360.webp" srcset="assets/img/m-rosa-360.webp 360w, assets/img/m-rosa-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Bebida rosa con hielo en vaso de plástico transparente" data-i18n-alt="dRosaAlt"></div>
+            <h3 class="drink-name" data-i18n="dRosa">Rosa Bombón</h3>
+            <p data-i18n="dRosaD">La de la casa: fresa, leche de coco y hielo. Ligera y fresca.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$59</b>
+              <button type="button" class="add" aria-label="Agregar Rosa Bombón" data-i18n-aria="addRosa">+</button>
+            </div>
+          </li>
+          <li class="drink reveal" data-id="cajeta" data-price-s="62" data-price-l="76">
+            <div class="drink-img"><img src="assets/img/m-cajeta-360.webp" srcset="assets/img/m-cajeta-360.webp 360w, assets/img/m-cajeta-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Frappé con crema batida y hilos de cajeta en vaso transparente" data-i18n-alt="dCajetaAlt"></div>
+            <h3 class="drink-name" data-i18n="dCajeta">Cajeta</h3>
+            <p data-i18n="dCajetaD">Café suave, cajeta y crema. El favorito de los golosos.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$62</b>
+              <button type="button" class="add" aria-label="Agregar Cajeta" data-i18n-aria="addCajeta">+</button>
+            </div>
+          </li>
+          <li class="drink reveal" data-id="moka" data-price-s="62" data-price-l="76">
+            <div class="drink-img"><img src="assets/img/m-moka-360.webp" srcset="assets/img/m-moka-360.webp 360w, assets/img/m-moka-700.webp 700w" sizes="(min-width: 960px) 26vw, (min-width: 700px) 42vw, 88vw" width="700" height="700" loading="lazy" decoding="async" alt="Frappé de café con crema en copa alta" data-i18n-alt="dMokaAlt"></div>
+            <h3 class="drink-name" data-i18n="dMoka">Moka</h3>
+            <p data-i18n="dMokaD">Café, chocolate y leche. Para la tarde que necesita energía.</p>
+            <div class="drink-foot">
+              <div class="size" role="radiogroup" aria-label="Tamaño" data-i18n-aria="sizeAria"><button type="button" role="radio" aria-checked="true" data-size="s" data-i18n="small">Chico</button><button type="button" role="radio" aria-checked="false" data-size="l" data-i18n="large">Grande</button></div>
+              <b class="drink-price">$62</b>
+              <button type="button" class="add" aria-label="Agregar Moka" data-i18n-aria="addMoka">+</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ARMA EL TUYO -->
+    <section class="build section" id="arma" aria-labelledby="build-title">
+      <div class="wrap">
+        <header class="sec-head center reveal">
+          <p class="eyebrow" data-i18n="buildK">Hazlo a tu gusto</p>
+          <h2 id="build-title"><span data-i18n="buildT1">Arma</span> <em data-i18n="buildT2">tu frappé</em></h2>
+          <p class="sec-sub" data-i18n="buildSub">Elige y mira cómo queda tu vaso. El precio se actualiza solo.</p>
+        </header>
+        <div class="builder">
+          <figure class="cup-stage reveal" aria-live="polite">
+            <svg class="cup" id="cup" viewBox="0 0 220 320" role="img" aria-labelledby="cup-desc">
+              <desc id="cup-desc"></desc>
+              <defs><clipPath id="cup-clip"><path d="M46 110h128l-14 186a12 12 0 0 1-12 11H72a12 12 0 0 1-12-11z"/></clipPath></defs>
+              <path class="straw" d="M128 18l-14 140" />
+              <g clip-path="url(#cup-clip)"><rect id="cup-fill" x="40" y="130" width="140" height="190" fill="#ff7aa8"/><rect id="cup-milk" x="40" y="130" width="140" height="190" fill="#fff" opacity=".18"/><path id="drizzle-in" d="M60 140c10 20 20-10 30 15s20-15 30 10 20-12 30 8" fill="none" stroke="#b9772f" stroke-width="5" stroke-linecap="round" opacity="0"/></g>
+              <path class="cup-line" d="M46 110h128l-14 186a12 12 0 0 1-12 11H72a12 12 0 0 1-12-11z"/>
+              <g id="cream"><path d="M40 112c-6-14 6-26 20-24 2-16 22-24 34-14 10-12 32-10 38 4 16-4 30 8 26 22 10 4 12 14 4 18H42c-6-2-6-4-2-6z" fill="#fffaf4"/></g>
+              <g id="t-chispas" opacity="0"><rect x="70" y="92" width="7" height="3" rx="1.5" fill="#ff4f93" transform="rotate(30 73 93)"/><rect x="96" y="80" width="7" height="3" rx="1.5" fill="#7ad3c4" transform="rotate(-20 99 81)"/><rect x="120" y="88" width="7" height="3" rx="1.5" fill="#ffc24b" transform="rotate(60 123 89)"/><rect x="142" y="98" width="7" height="3" rx="1.5" fill="#9b7bff" transform="rotate(10 145 99)"/><rect x="84" y="100" width="7" height="3" rx="1.5" fill="#7ad3c4" transform="rotate(-50 87 101)"/><rect x="108" y="96" width="7" height="3" rx="1.5" fill="#ff4f93" transform="rotate(80 111 97)"/></g>
+              <g id="t-galleta" opacity="0"><circle cx="78" cy="98" r="5" fill="#4a2c22"/><circle cx="112" cy="86" r="4" fill="#4a2c22"/><circle cx="136" cy="100" r="5" fill="#4a2c22"/><circle cx="96" cy="104" r="3" fill="#4a2c22"/></g>
+              <g id="t-fresas" opacity="0"><path d="M100 70c-8 0-12 8-8 16 3 6 8 10 8 10s5-4 8-10c4-8 0-16-8-16z" fill="#e8243c"/><path d="M95 70l5-6 5 6" fill="#3aa35c"/><circle cx="97" cy="78" r="1" fill="#ffd"/><circle cx="103" cy="82" r="1" fill="#ffd"/></g>
+              <g id="t-mazapan" opacity="0"><circle cx="140" cy="84" r="10" fill="#e9c79a"/><circle cx="140" cy="84" r="6" fill="none" stroke="#c9a06c" stroke-width="1.5"/></g>
+              <g id="t-perlas" opacity="0"><circle cx="80" cy="280" r="7" fill="#ff4f93"/><circle cx="98" cy="286" r="7" fill="#ff4f93"/><circle cx="116" cy="282" r="7" fill="#ff4f93"/><circle cx="134" cy="288" r="7" fill="#ff4f93"/><circle cx="90" cy="270" r="7" fill="#ff7aa8"/><circle cx="126" cy="272" r="7" fill="#ff7aa8"/></g>
+              <path id="t-cajeta" d="M52 108c8 10 14-6 22 4s14-8 22 2 14-10 22 0 14-8 22 2 12-6 18 0" fill="none" stroke="#b9772f" stroke-width="5" stroke-linecap="round" opacity="0"/>
+            </svg>
+            <figcaption><span id="cup-size-label">Mediano · 16 oz</span></figcaption>
+          </figure>
+
+          <div class="controls">
+            <fieldset class="ctl reveal">
+              <legend><span class="n">1</span> <span data-i18n="b1">Sabor</span></legend>
+              <div class="swatches" id="opt-base"></div>
+            </fieldset>
+            <fieldset class="ctl reveal">
+              <legend><span class="n">2</span> <span data-i18n="b2">Tamaño</span></legend>
+              <div class="chips" id="opt-size"></div>
+            </fieldset>
+            <fieldset class="ctl reveal">
+              <legend><span class="n">3</span> <span data-i18n="b3">Leche</span></legend>
+              <div class="chips" id="opt-milk"></div>
+            </fieldset>
+            <fieldset class="ctl reveal">
+              <legend><span class="n">4</span> <span data-i18n="b4">Toppings</span> <small data-i18n="b4s">(+$10 c/u, la crema va gratis)</small></legend>
+              <div class="chips" id="opt-top"></div>
+            </fieldset>
+            <div class="build-total reveal">
+              <p><span data-i18n="yourDrink">Tu frappé</span><b id="build-price">$69</b></p>
+              <p class="build-desc" id="build-desc"></p>
+              <button type="button" class="btn btn-pink btn-block" id="build-add"><span data-i18n="buildAdd">Agregar a mi pedido</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMOS + LEALTAD -->
+    <section class="promos section" id="promos" aria-labelledby="promos-title">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow" data-i18n="promosK">Promos</p>
+          <h2 id="promos-title"><span data-i18n="promosT1">Más dulce</span> <em data-i18n="promosT2">si vienes seguido</em></h2>
+        </header>
+        <div class="promo-grid">
+          <article class="promo reveal"><p class="promo-tag" data-i18n="p1t">Miércoles</p><p class="promo-big">2×1</p><p data-i18n="p1">En frappés chicos de fresa todo el día.</p></article>
+          <article class="promo promo-alt reveal"><p class="promo-tag" data-i18n="p2t">Lunes a viernes</p><p class="promo-big">4–6</p><p data-i18n="p2">Hora feliz: topping gratis en cualquier frappé grande.</p></article>
+          <article class="loyalty reveal" aria-labelledby="loy-title">
+            <p class="promo-tag" data-i18n="loyK">Tarjeta Bombón</p>
+            <h3 id="loy-title" data-i18n="loyT">Junta 8 sellos y el 9º va por nuestra cuenta</h3>
+            <ol class="stamps" aria-hidden="true"><li class="on"></li><li class="on"></li><li class="on"></li><li></li><li></li><li></li><li></li><li></li><li class="gift">9</li></ol>
+            <p class="loy-note" data-i18n="loyNote">Te sellamos en cada frappé, en tienda o a domicilio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery section" aria-labelledby="gal-title">
+      <div class="wrap">
+        <header class="sec-head center reveal">
+          <p class="eyebrow" data-i18n="galK">En Bombón</p>
+          <h2 id="gal-title"><span data-i18n="galT1">Todo se ve</span> <em data-i18n="galT2">color de rosa</em></h2>
+        </header>
+        <ul class="gal">
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-cono-800.webp"><img src="assets/img/g-cono-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Mano sosteniendo un cono de helado suave de frutos rojos" data-i18n-alt="g2"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-terraza-800.webp"><img src="assets/img/g-terraza-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Terraza con mesas y sillas rosas sobre la banqueta" data-i18n-alt="g3"></button></li>
+          <li class="reveal"><button type="button" class="shot" data-full="assets/img/g-desayuno-800.webp"><img src="assets/img/g-desayuno-420.webp" width="420" height="525" loading="lazy" decoding="async" alt="Malteada de fresa junto a un desayuno sobre la mesa" data-i18n-alt="g6"></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section class="reviews section" aria-labelledby="rev-title">
+      <div class="wrap">
+        <header class="sec-head center reveal">
+          <p class="eyebrow" data-i18n="revK">Reseñas</p>
+          <h2 id="rev-title"><span data-i18n="revT1">Clientes</span> <em data-i18n="revT2">bien felices</em></h2>
+          <p class="note" data-i18n="revNote">Reseñas de ejemplo para esta página de muestra.</p>
+        </header>
+        <ul class="rev-list">
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote data-i18n="r1">“El de fresas con crema sabe a fresa de verdad, no a jarabe. Ya voy por mi segunda tarjeta de sellos.”</blockquote><p class="who">Andrea · SM 15</p></li>
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote data-i18n="r2">“Armé uno de taro con perlas y quedó idéntico a como lo vi en la página. Me encantó.”</blockquote><p class="who">Lupita · Cancún</p></li>
+          <li class="reveal"><p class="stars" role="img" aria-label="5 de 5 estrellas" data-i18n-aria="stars5">★★★★★</p><blockquote>“So cute! The pink shake was perfect after the beach, and ordering on WhatsApp was easy.”</blockquote><p class="who">Chloe · USA</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- VISÍTANOS -->
+    <section class="visit section" id="visitanos" aria-labelledby="visit-title">
+      <div class="wrap visit-in">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="visitK">Visítanos</p>
+          <h2 id="visit-title"><span data-i18n="visitT1">Ven por tu</span> <em data-i18n="visitT2">dosis rosa</em></h2>
+          <dl class="hours">
+            <div data-days="1,2,3,4"><dt data-i18n="hd1">Lunes a jueves</dt><dd>12:00 – 21:00</dd></div>
+            <div data-days="5,6"><dt data-i18n="hd2">Viernes y sábado</dt><dd>12:00 – 22:30</dd></div>
+            <div data-days="0"><dt data-i18n="hd3">Domingo</dt><dd>13:00 – 21:00</dd></div>
+          </dl>
+          <ul class="perks"><li data-i18n="k1">Para llevar</li><li data-i18n="k2">A domicilio</li><li data-i18n="k3">Pago con tarjeta</li><li data-i18n="k4">Wi-Fi</li></ul>
+          <p class="addr"><b data-i18n="addr">Av. Tulum, Cancún, Q. Roo</b><br><span data-i18n="addrNote">Ubicación de ejemplo para esta página de muestra.</span></p>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Tulum+Canc%C3%BAn" target="_blank" rel="noopener noreferrer" data-i18n="mapOpen">Cómo llegar ↗</a>
+        </div>
+        <div class="map reveal" id="map">
+          <div class="map-facade" aria-hidden="true"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#ffe3ee"/><path d="M-20 80 420 110M-20 220 420 190M100-20 80 320M300-20 320 320" stroke="#fff" stroke-width="14"/><path d="M-20 150 420 150" stroke="#fff6fa" stroke-width="24"/><circle cx="60" cy="250" r="30" fill="#ffd0e1"/><circle cx="350" cy="50" r="22" fill="#ffd0e1"/></svg><span class="map-pin"></span></div>
+          <button class="btn btn-pink map-load" type="button" id="map-load" data-i18n="mapLoad">Ver mapa</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <a class="brand" href="#inicio" aria-label="Bombón, volver arriba" data-i18n-aria="toTop">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="14"/><path d="M13 18h18l-2.4 19H15.4z" fill="#fff"/><path d="M11.5 18c0-6 4.6-10 10.5-10s10.5 4 10.5 10z" fill="#ffd3e4"/><path d="M25.5 4.5 23 18" stroke="#7a1846" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span>Bombón<small data-i18n="brandSub">Frappés y malteadas</small></span>
+      </a>
+      <p class="credit"><span data-i18n="demo">Página de ejemplo, diseñada por</span> <a href="../../">Alexis Caamal</a>. <span data-i18n="demo2">Bombón es un negocio ficticio.</span></p>
+      <details class="photo-credits">
+        <summary data-i18n="photos">Créditos de fotos (Unsplash)</summary>
+        <p>Zyanya Citlalli, Sebastian Coman Photography, ikhsan baihaqi, Doris Morgan, Victor Rutka, kimia kazemi, Tanya Barrow, Petra Reid, Nellie Adamyan —<a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">unsplash.com</a></p>
+      </details>
+    </div>
+  </footer>
+
+  <!-- Barra y hoja del pedido -->
+  <div class="orderbar" id="orderbar" hidden>
+    <button type="button" class="orderbar-btn" id="open-order"><span class="ob-count" id="ob-count">0</span><span data-i18n="obLabel">Ver mi pedido</span><b id="ob-total">$0</b></button>
+  </div>
+  <a class="wa-float js-wa" id="wa-float" href="https://wa.me/529985358145" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp" data-i18n-aria="waAria">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg>
+  </a>
+  <dialog class="sheet" id="order" aria-labelledby="order-title">
+    <div class="sheet-in">
+      <div class="sheet-head"><h2 id="order-title" data-i18n="orderT">Tu pedido</h2><button type="button" class="sheet-close" id="close-order" aria-label="Cerrar" data-i18n-aria="close">×</button></div>
+      <ul class="sheet-list" id="sheet-list"></ul>
+      <p class="sheet-empty" id="sheet-empty" data-i18n="sheetEmpty">Tu pedido está vacío.</p>
+      <p class="sheet-total"><span data-i18n="total">Total</span><b id="sheet-total">$0</b></p>
+      <fieldset class="mode">
+        <legend data-i18n="modeL">¿Cómo lo quieres?</legend>
+        <label><input type="radio" name="mode" value="pickup" checked> <span data-i18n="modePick">Paso por él</span></label>
+        <label><input type="radio" name="mode" value="delivery"> <span data-i18n="modeDel">A domicilio</span></label>
+      </fieldset>
+      <label class="field"><span data-i18n="nameL">Tu nombre</span><input type="text" id="cust-name" autocomplete="given-name" maxlength="40"></label>
+      <label class="field"><span data-i18n="notesL">Notas (menos azúcar, dirección…)</span><textarea id="cust-notes" rows="2" maxlength="200"></textarea></label>
+      <a class="btn btn-wa btn-block" id="send-order" href="https://wa.me/529985358145" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11 11 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg><span data-i18n="send">Enviar pedido por WhatsApp</span></a>
+      <p class="sheet-note" data-i18n="sheetNote">Página de ejemplo: el pedido llega a Alexis Caamal, el diseñador, no a una frappería real.</p>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada" data-i18n-aria="lbAria">
+    <img src="" alt="" id="lightbox-img">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Cerrar" data-i18n-aria="close">×</button>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
