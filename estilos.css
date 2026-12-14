@@ -176,6 +176,20 @@ em{font-style:italic;color:var(--coral)}
 .steps h3{font-size:18px;font-weight:800;align-self:end}
 .steps p{margin:4px 0 0;color:var(--muted);font-size:15px}
 
+/* Sobre mí */
+.section-sobre{background:radial-gradient(700px 420px at 100% 0%,rgba(43,179,163,.12),transparent 60%),var(--sand);margin-bottom:72px}
+.sobre{display:grid;gap:34px;align-items:center}
+.sobre-foto{max-width:340px;width:100%;margin:0 auto}
+.sobre-foto img,.sobre-foto-vacia{width:100%;aspect-ratio:1;border-radius:32px;object-fit:cover;box-shadow:0 30px 50px -30px rgba(16,41,43,.6)}
+.sobre-foto-vacia{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#fff;border:2px dashed var(--line)}
+.sobre-foto-vacia span{width:96px;height:96px;border-radius:26px;background:var(--ink);color:var(--sand);display:grid;place-items:center;font:600 54px/1 var(--serif)}
+.sobre-copy h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,6.4vw,50px);letter-spacing:-.02em;margin-bottom:18px}
+.sobre-copy p:not(.eyebrow){margin:0 0 14px;font-size:17px;color:var(--ink-2);max-width:36em}
+.sobre-datos{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.sobre-datos li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #e8e0d1;border-radius:14px;padding:12px 16px;font-weight:700;font-size:15px}
+.sobre-ico{width:38px;height:38px;flex:none;border-radius:11px;background:rgba(43,179,163,.16);color:#11695d;display:grid;place-items:center}
+.sobre-ico svg{width:21px;height:21px}
+
 /* Marcador de dato pendiente (para encontrarlo fácil) */
 .pend{background:#fff3cd;color:#6b4800;border:1px dashed #c99700;border-radius:6px;padding:0 6px;font-weight:700;font-size:.85em;font-family:var(--sans);font-style:normal}
 
@@ -284,6 +298,10 @@ em{font-style:italic;color:var(--coral)}
   .card-wide p{font-size:15.5px;margin-bottom:18px}
   .card-wide .card-link{margin-top:0}
   .feature{grid-template-columns:1.2fr .8fr;padding:44px}
+  .sobre{grid-template-columns:.75fr 1.25fr;gap:64px}
+  .sobre-foto{max-width:none}
+  .sobre-datos{grid-template-columns:repeat(3,1fr)}
+  .sobre-datos li{flex-direction:column;align-items:flex-start;gap:10px;padding:16px}
   .caso{grid-template-columns:.9fr 1.1fr;gap:44px;padding:34px;align-items:start}
   .caso-visual{position:sticky;top:96px;padding:34px 26px;gap:16px}
   .steps{grid-template-columns:repeat(4,1fr)}
