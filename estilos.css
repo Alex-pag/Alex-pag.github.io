@@ -75,7 +75,8 @@ em{font-style:italic;color:var(--coral)}
 /* Franja */
 .strip{background:var(--ink);color:var(--sand);overflow:hidden;padding:14px 0}
 .strip-track{display:flex;gap:22px;width:max-content;animation:slide 38s linear infinite;font:400 20px/1 var(--serif);font-style:italic}
-.strip i{color:var(--coral);font-style:normal}
+.strip-group{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.strip i,.strip-sep{color:var(--coral);font-style:normal}
 @keyframes slide{to{transform:translateX(-50%)}}
 
 /* Secciones */
