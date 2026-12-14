@@ -63,6 +63,11 @@ em{font-style:italic;color:var(--coral)}
 .hero-points{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;font-weight:600;color:var(--ink-2)}
 .hero-points li::before{content:"✓";color:var(--wa);font-weight:800;margin-right:7px}
 
+.hero-bilingue{display:flex;align-items:center;gap:14px;margin:22px 0 0;padding:14px 16px;max-width:34em;background:#fff;border:1px solid var(--line);border-left:4px solid var(--sea);border-radius:14px;font-size:15.5px;line-height:1.45;color:var(--ink-2)}
+.hero-bilingue b{color:var(--ink)}
+.lang-chip{flex:none;display:inline-flex;align-items:center;gap:4px;padding:8px 10px;border-radius:10px;background:var(--ink);color:var(--sand);font-weight:800;font-size:13px;letter-spacing:.06em}
+.lang-chip i{color:var(--coral);font-style:normal}
+
 .hero-phones{position:relative;height:430px;max-width:440px;width:100%;margin:0 auto}
 .phone{position:absolute;width:190px;aspect-ratio:1/2;border-radius:30px;background:#0b1718;padding:7px;box-shadow:0 30px 60px -24px rgba(16,41,43,.55)}
 .phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:24px}
@@ -310,6 +315,11 @@ em{font-style:italic;color:var(--coral)}
   .card-wide h3{font-size:24px}
   .card-wide p{font-size:15.5px;margin-bottom:18px}
   .card-wide .card-link{margin-top:0}
+  .card-personal{grid-column:1/-1;grid-template-columns:260px 1fr;grid-template-rows:auto}
+  .card-personal .card-shot{height:250px;padding:20px 24px 0}
+  .card-personal .card-shot img{width:100%}
+  .card-personal .card-body{justify-content:center;padding:28px 34px;max-width:620px}
+  .card-personal .card-link{margin-top:4px}
   .feature{grid-template-columns:1.2fr .8fr;padding:44px}
   .sobre{grid-template-columns:.75fr 1.25fr;gap:64px}
   .sobre-foto{max-width:none}
