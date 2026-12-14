@@ -195,7 +195,7 @@ em{font-style:italic;color:var(--coral)}
 .steps p{margin:4px 0 0;color:var(--muted);font-size:15px}
 
 /* Sobre mí */
-.section-sobre{background:radial-gradient(700px 420px at 100% 0%,rgba(43,179,163,.12),transparent 60%),var(--sand);margin-bottom:72px}
+.section-sobre{background:radial-gradient(700px 420px at 100% 0%,rgba(43,179,163,.12),transparent 60%),var(--sand)}
 .sobre{display:grid;gap:34px;align-items:center}
 .sobre-foto{max-width:340px;width:100%;margin:0 auto}
 .sobre-foto img,.sobre-foto-vacia{width:100%;aspect-ratio:1;border-radius:32px;object-fit:cover;box-shadow:0 30px 50px -30px rgba(16,41,43,.6)}
@@ -212,7 +212,6 @@ em{font-style:italic;color:var(--coral)}
 .pend{background:#fff3cd;color:#6b4800;border:1px dashed #c99700;border-radius:6px;padding:0 6px;font-weight:700;font-size:.85em;font-family:var(--sans);font-style:normal}
 
 /* Testimonios */
-.section-testi{padding-top:0}
 .grid-testi{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
 .grid-testi:has(> :only-child){max-width:780px}
 .testi{margin:0;background:#fff;border:1px solid #e8e0d1;border-radius:var(--radius);padding:26px 24px 22px;box-shadow:0 18px 36px -30px rgba(16,41,43,.45)}
@@ -227,7 +226,7 @@ em{font-style:italic;color:var(--coral)}
 .testi figcaption small.pend{display:inline-block;color:#6b4800;margin-top:6px}
 
 /* Preguntas frecuentes */
-.section-faq{padding-top:0}
+.section.section-faq{padding-top:0}
 .faq{display:grid;gap:12px;max-width:820px}
 .faq-item{background:#fff;border:1px solid #e8e0d1;border-radius:16px;overflow:hidden}
 .faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:16px 20px;font-weight:800;font-size:17px}
@@ -238,7 +237,7 @@ em{font-style:italic;color:var(--coral)}
 .faq-item p{margin:0;padding:0 20px 20px;color:var(--ink-2);font-size:16px;max-width:40em}
 
 /* Contacto */
-.contact{padding-top:0}
+.section.contact{padding-top:0}
 .contact-card{background:var(--sand);border-radius:28px;padding:40px 22px;text-align:center;background-image:radial-gradient(500px 260px at 50% 0%,rgba(43,179,163,.18),transparent 70%)}
 .contact-card .lead{margin:16px auto 28px}
 .contact-list{display:grid;gap:10px;margin:32px auto 0;max-width:640px;text-align:left}
