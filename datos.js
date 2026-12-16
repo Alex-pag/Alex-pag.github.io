@@ -6,9 +6,9 @@ window.DATOS = {
 
   // PRECIOS DE REFERENCIA ("desde"). Cambia solo el número.
   precios: {
-    mapsWhatsapp: { monto: 600,  nota: 'pago único' },
-    pagina:       { monto: 1500, nota: 'pago único' },
-    videos:       { monto: 1200, nota: 'al mes · 4 videos' }
+    mapsWhatsapp: { monto: 150,  nota: 'pago único' },
+    pagina:       { monto: 400,  nota: 'pago único' },
+    videos:       { monto: 500,  nota: 'al mes · 8 videos' }
   },
 
   // TESTIMONIOS. Para agregar uno, copia un bloque { ... }, pégalo abajo y cambia los textos.
